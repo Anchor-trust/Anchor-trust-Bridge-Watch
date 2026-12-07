@@ -59,7 +59,7 @@
     "analytics"
   ],
   "devDependencies": {
-    "@playwright/test": "^1.54.2",
+    "@playwright/test": "^1.65.2",
     "@types/use-sync-external-store": "^1.5.0"
   },
   "overrides": {
