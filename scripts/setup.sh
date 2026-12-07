@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =============================================================================
-# Bridge Watch — Development Environment Setup Script
+# Anchor-trust-Bridge-Watch — Development Environment Setup Script
 #
 # Automates local development environment configuration:
 #   - Prerequisites checking
@@ -138,7 +138,7 @@ parse_args() {
 
 show_help() {
   cat <<'HELP'
-Bridge Watch — Development Environment Setup
+Anchor-trust-Bridge-Watch — Development Environment Setup
 
 Usage: ./scripts/setup.sh [OPTIONS]
 
@@ -708,7 +708,7 @@ EOF
 print_summary() {
   echo ""
   printf "${BOLD}${GREEN}%s${RESET}\n" "════════════════════════════════════════════════════════"
-  printf "${BOLD}${GREEN}  ✔  Bridge Watch — Setup Complete${RESET}\n"
+  printf "${BOLD}${GREEN}  ✔  Anchor-trust-Bridge-Watch — Setup Complete${RESET}\n"
   printf "${BOLD}${GREEN}%s${RESET}\n" "════════════════════════════════════════════════════════"
   echo ""
   info "Next steps:"
@@ -767,7 +767,7 @@ main() {
 
   echo ""
   printf "${BOLD}${CYAN}╔══════════════════════════════════════════════════════╗${RESET}\n"
-  printf "${BOLD}${CYAN}║     Bridge Watch — Development Environment Setup    ║${RESET}\n"
+  printf "${BOLD}${CYAN}║     Anchor-trust-Bridge-Watch — Development Environment Setup    ║${RESET}\n"
   printf "${BOLD}${CYAN}╚══════════════════════════════════════════════════════╝${RESET}\n"
   echo ""
 

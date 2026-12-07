@@ -2,7 +2,7 @@
 
 ## Overview
 
-This implementation adds a comprehensive analytics aggregation service to Bridge Watch that computes and caches statistics across all monitored bridge and asset data for dashboard displays and reporting.
+This implementation adds a comprehensive analytics aggregation service to Anchor-trust-Bridge-Watch that computes and caches statistics across all monitored bridge and asset data for dashboard displays and reporting.
 
 ## Issue Reference
 

@@ -1,6 +1,6 @@
 # Circuit Breaker Contract
 
-The Circuit Breaker is a critical safety mechanism for Bridge-Watch that provides emergency pause capabilities across the protocol. It automatically halts operations when anomalies are detected, with governance-controlled recovery procedures.
+The Circuit Breaker is a critical safety mechanism for Anchor-trust-Bridge-Watch that provides emergency pause capabilities across the protocol. It automatically halts operations when anomalies are detected, with governance-controlled recovery procedures.
 
 ## Overview
 

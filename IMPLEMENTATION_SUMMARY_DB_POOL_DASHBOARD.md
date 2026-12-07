@@ -2,7 +2,7 @@
 
 ## Summary
 
-Successfully implemented a production-grade Database Connection Pool Dashboard for Bridge Watch that provides real-time and historical connection pool metrics, enables safe operator controls, and integrates seamlessly with the existing observability stack.
+Successfully implemented a production-grade Database Connection Pool Dashboard for Anchor-trust-Bridge-Watch that provides real-time and historical connection pool metrics, enables safe operator controls, and integrates seamlessly with the existing observability stack.
 
 ## Implementation Status
 

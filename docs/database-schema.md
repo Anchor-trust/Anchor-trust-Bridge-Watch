@@ -4,7 +4,7 @@
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│                        STELLAR BRIDGE WATCH — DATABASE                      │
+│                        STELLAR Anchor-trust-Bridge-Watch — DATABASE                      │
 │                    PostgreSQL 15+ with TimescaleDB extension                │
 └─────────────────────────────────────────────────────────────────────────────┘
 

@@ -1,6 +1,6 @@
 /**
  * @file index.ts
- * @module @bridge-watch/contract-sdk
+ * @module @Anchor-trust-Bridge-Watch/contract-sdk
  * @description Main entry point for the BridgeWatch Soroban Contract SDK.
  * Provides client abstractions, typed contract interaction helpers, error definitions,
  * compatibility utilities, and testing tools.

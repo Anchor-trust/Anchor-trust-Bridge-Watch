@@ -1,12 +1,12 @@
 # Soroban Smart Contract Architecture Overview
 
-This document describes the architectural topology, module design, data storage layout, upgrade strategies, and external integrations for the Stellar Bridge-Watch smart contracts implemented in Soroban (`contracts/soroban/src/`).
+This document describes the architectural topology, module design, data storage layout, upgrade strategies, and external integrations for the Stellar Anchor-trust-Bridge-Watch smart contracts implemented in Soroban (`contracts/soroban/src/`).
 
 ---
 
 ## 1. System Architecture & Contract Relationships
 
-The Bridge-Watch on-chain system provides real-time security telemetry, reserve verification, automated circuit breakers, rate limiting, and governance mechanisms for Stellar cross-chain bridges.
+The Anchor-trust-Bridge-Watch on-chain system provides real-time security telemetry, reserve verification, automated circuit breakers, rate limiting, and governance mechanisms for Stellar cross-chain bridges.
 
 ```mermaid
 graph TD

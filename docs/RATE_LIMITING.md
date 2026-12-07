@@ -1,6 +1,6 @@
 # Rate Limiting and Throttling Documentation
 
-This document describes the comprehensive rate limiting and throttling system implemented for Stellar Bridge Watch API endpoints.
+This document describes the comprehensive rate limiting and throttling system implemented for Stellar Anchor-trust-Bridge-Watch API endpoints.
 
 ## Overview
 
@@ -178,7 +178,7 @@ Authorization: X-API-Key: admin_123
 class RateLimitedAPIClient {
   constructor(apiKey) {
     this.apiKey = apiKey;
-    this.baseURL = 'https://api.bridge-watch.com';
+    this.baseURL = 'https://api.Anchor-trust-Bridge-Watch.com';
   }
 
   async request(endpoint, options = {}) {

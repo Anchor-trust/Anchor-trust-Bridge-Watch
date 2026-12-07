@@ -1,6 +1,6 @@
 # Scalability
 
-Scaling strategies, performance considerations, and capacity planning for Stellar Bridge Watch.
+Scaling strategies, performance considerations, and capacity planning for Stellar Anchor-trust-Bridge-Watch.
 
 ## Current Architecture Scalability
 

@@ -1,6 +1,6 @@
 # Frontend Architecture
 
-Design and structure of the Stellar Bridge Watch React dashboard application.
+Design and structure of the Stellar Anchor-trust-Bridge-Watch React dashboard application.
 
 ## Overview
 

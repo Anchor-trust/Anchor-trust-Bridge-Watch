@@ -6,7 +6,7 @@ Accepted
 
 ## Context
 
-Bridge Watch's frontend needs global state management for bridge data, user preferences, alert configurations, and real-time WebSocket data. The state management solution must handle frequent real-time updates without excessive re-renders.
+Anchor-trust-Bridge-Watch's frontend needs global state management for bridge data, user preferences, alert configurations, and real-time WebSocket data. The state management solution must handle frequent real-time updates without excessive re-renders.
 
 Options considered:
 1. **Redux Toolkit** — Mature, feature-rich, large ecosystem

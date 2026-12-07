@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Trusted Source Registry is a security feature that controls which external addresses are authorized to submit contract data (health scores, price updates, etc.) to the Bridge Watch contract. This provides an additional layer of access control beyond role-based permissions.
+The Trusted Source Registry is a security feature that controls which external addresses are authorized to submit contract data (health scores, price updates, etc.) to the Anchor-trust-Bridge-Watch contract. This provides an additional layer of access control beyond role-based permissions.
 
 ## Trust Model
 
@@ -410,5 +410,5 @@ Potential future improvements:
 ## References
 
 - [ACL Module Documentation](../src/acl.rs)
-- [Bridge Watch Contract](../src/lib.rs)
+- [Anchor-trust-Bridge-Watch Contract](../src/lib.rs)
 - [Test Suite](../tests/source_trust.test.rs)

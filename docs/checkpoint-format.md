@@ -1,6 +1,6 @@
 # Checkpoint Format
 
-Bridge Watch checkpoints store a bounded history of contract state snapshots for historical analysis, comparison, and restore.
+Anchor-trust-Bridge-Watch checkpoints store a bounded history of contract state snapshots for historical analysis, comparison, and restore.
 
 ## Stored Components
 

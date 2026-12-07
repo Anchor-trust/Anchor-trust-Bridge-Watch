@@ -1,6 +1,6 @@
 # Request Logging and Tracing Documentation
 
-This document describes the comprehensive request logging and distributed tracing system implemented for Stellar Bridge Watch API.
+This document describes the comprehensive request logging and distributed tracing system implemented for Stellar Anchor-trust-Bridge-Watch API.
 
 ## Overview
 
@@ -88,7 +88,7 @@ interface TraceContext {
 ```bash
 # Logging Configuration
 LOG_LEVEL=info                          # Log level (trace, debug, info, warn, error, fatal)
-LOG_FILE=/var/log/bridge-watch.log     # Log file path (optional)
+LOG_FILE=/var/log/Anchor-trust-Bridge-Watch.log     # Log file path (optional)
 LOG_MAX_FILE_SIZE=104857600            # Max file size in bytes (100MB)
 LOG_MAX_FILES=10                       # Number of log files to retain
 LOG_RETENTION_DAYS=30                  # Log retention period

@@ -1,5 +1,5 @@
 # Module: Database/RDS (PostgreSQL + TimescaleDB)
-# Purpose: Provision a managed RDS instance configured for Bridge Watch analytics.
+# Purpose: Provision a managed RDS instance configured for Anchor-trust-Bridge-Watch analytics.
 
 variable "vpc_id" {
   description = "The ID of the VPC where the RDS instance will be deployed"
@@ -48,7 +48,7 @@ variable "kms_key_id" {
 resource "aws_security_group" "rds" {
   name        = "bridge-watch-${var.environment}-rds-sg"
   vpc_id      = var.vpc_id
-  description = "Security group for Bridge Watch database"
+  description = "Security group for Anchor-trust-Bridge-Watch database"
 
   ingress {
     from_port   = 5432
@@ -83,7 +83,7 @@ resource "aws_db_subnet_group" "main" {
 resource "aws_db_parameter_group" "postgresql" {
   name        = "bridge-watch-parameter-group"
   family      = "postgres15"
-  description = "Bridge-Watch RDS parameter group with TimescaleDB support"
+  description = "Anchor-trust-Bridge-Watch RDS parameter group with TimescaleDB support"
 
   parameter {
     name  = "shared_preload_libraries"

@@ -2,7 +2,7 @@
 
 ## Overview
 
-This PR implements a comprehensive metrics collection system for Stellar Bridge Watch, providing Prometheus-compatible metrics for monitoring, alerting, and performance analysis.
+This PR implements a comprehensive metrics collection system for Stellar Anchor-trust-Bridge-Watch, providing Prometheus-compatible metrics for monitoring, alerting, and performance analysis.
 
 ## Changes Summary
 

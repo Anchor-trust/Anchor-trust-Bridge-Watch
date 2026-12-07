@@ -1,6 +1,6 @@
 # Load Testing Methodology
 
-This document defines how Bridge-Watch performance is validated and how regressions are detected.
+This document defines how Anchor-trust-Bridge-Watch performance is validated and how regressions are detected.
 
 ## Objectives
 

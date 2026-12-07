@@ -5,8 +5,8 @@ import { mockCoreApi } from "../utils/mockApi";
 
 test.beforeEach(async ({ page }) => {
   await page.addInitScript(() => {
-    window.localStorage.setItem("bridge-watch:onboarding:v1", "true");
-    window.localStorage.setItem("bridge-watch:dashboard-tour:v1", JSON.stringify({ completed: true, lastStep: 0, seen: true }));
+    window.localStorage.setItem("Anchor-trust-Bridge-Watch:onboarding:v1", "true");
+    window.localStorage.setItem("Anchor-trust-Bridge-Watch:dashboard-tour:v1", JSON.stringify({ completed: true, lastStep: 0, seen: true }));
     window.localStorage.removeItem("bw_read_incidents");
   });
   await mockCoreApi(page);

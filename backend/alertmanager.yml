@@ -1,4 +1,4 @@
-# Alertmanager Configuration for Stellar Bridge Watch
+# Alertmanager Configuration for Stellar Anchor-trust-Bridge-Watch
 
 global:
   # The smarthost and SMTP sender used for mail notifications.
@@ -61,7 +61,7 @@ receivers:
     slack_configs:
       - api_url: "https://hooks.slack.com/services/YOUR/SLACK/WEBHOOK"
         channel: "#alerts"
-        title: "Stellar Bridge Watch Alert"
+        title: "Stellar Anchor-trust-Bridge-Watch Alert"
         text: '{{ range .Alerts }}{{ .Annotations.summary }}\n{{ end }}'
 
     email_configs:

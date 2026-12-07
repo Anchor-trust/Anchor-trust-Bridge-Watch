@@ -2,10 +2,10 @@
   "dashboard": {
     "id": null,
     "uid": "stellar-bridge-watch-blockchain",
-    "title": "Bridge Watch - Stellar Blockchain Health",
+    "title": "Anchor-trust-Bridge-Watch - Stellar Blockchain Health",
     "description": "Soroban RPC latency, ledger close intervals, ingestion lag and contract resource usage. Requires the backend to export the metrics named in each panel description.",
     "tags": [
-      "bridge-watch",
+      "Anchor-trust-Bridge-Watch",
       "stellar",
       "soroban",
       "blockchain"

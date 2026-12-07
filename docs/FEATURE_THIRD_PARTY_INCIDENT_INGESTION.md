@@ -2,7 +2,7 @@
 
 ## Overview
 
-This feature enables Bridge Watch to automatically ingest and track incidents from third-party status pages and monitoring systems. It provides a unified view of incidents affecting bridge operations, external dependencies, and connected chains.
+This feature enables Anchor-trust-Bridge-Watch to automatically ingest and track incidents from third-party status pages and monitoring systems. It provides a unified view of incidents affecting bridge operations, external dependencies, and connected chains.
 
 ## API Contract
 

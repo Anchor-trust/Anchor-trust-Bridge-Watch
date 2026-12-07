@@ -5,7 +5,7 @@ version: "3.8"
 # Or simply: make dev
 
 networks:
-  bridge-watch:
+  Anchor-trust-Bridge-Watch:
     driver: bridge
 
 services:
@@ -36,7 +36,7 @@ services:
       retries: 5
       start_period: 30s
     networks:
-      - bridge-watch
+      - Anchor-trust-Bridge-Watch
 
   # ---------------------------------------------------------------------------
   # Redis
@@ -59,7 +59,7 @@ services:
       retries: 5
       start_period: 10s
     networks:
-      - bridge-watch
+      - Anchor-trust-Bridge-Watch
 
   # ---------------------------------------------------------------------------
   # Backend (Fastify + TypeScript)
@@ -101,7 +101,7 @@ services:
       retries: 3
       start_period: 60s
     networks:
-      - bridge-watch
+      - Anchor-trust-Bridge-Watch
 
   # ---------------------------------------------------------------------------
   # Frontend (Vite → Nginx)
@@ -125,7 +125,7 @@ services:
       retries: 3
       start_period: 20s
     networks:
-      - bridge-watch
+      - Anchor-trust-Bridge-Watch
 
   # ---------------------------------------------------------------------------
   # PgAdmin 4  (start with: docker compose --profile tools up)
@@ -149,7 +149,7 @@ services:
     profiles:
       - tools
     networks:
-      - bridge-watch
+      - Anchor-trust-Bridge-Watch
 
   # ---------------------------------------------------------------------------
   # Redis Commander  (start with: docker compose --profile tools up)
@@ -170,7 +170,7 @@ services:
     profiles:
       - tools
     networks:
-      - bridge-watch
+      - Anchor-trust-Bridge-Watch
 
 volumes:
   postgres_data:

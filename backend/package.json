@@ -2,7 +2,7 @@
   "name": "backend",
   "version": "0.1.0",
   "private": true,
-  "description": "Stellar Bridge Watch backend API and monitoring services",
+  "description": "Stellar Anchor-trust-Bridge-Watch backend API and monitoring services",
   "main": "dist/index.js",
   "scripts": {
     "dev": "tsx watch src/index.ts",

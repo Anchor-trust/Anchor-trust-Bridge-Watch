@@ -3,7 +3,7 @@
 ## A
 
 **Aggregation**
-The process of combining data from multiple sources to provide a unified view. Bridge Watch aggregates liquidity from multiple DEXs and prices from multiple sources.
+The process of combining data from multiple sources to provide a unified view. Anchor-trust-Bridge-Watch aggregates liquidity from multiple DEXs and prices from multiple sources.
 
 **Alert**
 A notification triggered when specific conditions are met, such as price deviations or bridge supply mismatches.
@@ -138,4 +138,4 @@ An HTTP callback that sends real-time data to a specified URL when an event occu
 
 ---
 
-Don't see a term you're looking for? [Suggest an addition on GitHub](https://github.com/StellaBridge/Bridge-Watch/issues).
+Don't see a term you're looking for? [Suggest an addition on GitHub](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/issues).

@@ -1,8 +1,8 @@
-# Stellar Bridge-Watch SDK Error Recovery Guide
+# Stellar Anchor-trust-Bridge-Watch SDK Error Recovery Guide
 
 ## Overview
 
-The Stellar Bridge-Watch SDK provides client-side resilience patterns to ensure robust, uninterrupted operation when communicating with Soroban RPC nodes, Horizon clusters, and the Bridge-Watch platform API.
+The Stellar Anchor-trust-Bridge-Watch SDK provides client-side resilience patterns to ensure robust, uninterrupted operation when communicating with Soroban RPC nodes, Horizon clusters, and the Anchor-trust-Bridge-Watch platform API.
 
 ---
 

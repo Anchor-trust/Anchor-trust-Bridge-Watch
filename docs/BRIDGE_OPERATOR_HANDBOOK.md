@@ -138,7 +138,7 @@ Perform these checks daily:
 
    ```bash
    # Query last 24 hours of transfers
-   curl -X GET "https://api.bridge-watch.io/v1/transfers?bridge_id=$BRIDGE_ID&since=24h"
+   curl -X GET "https://api.Anchor-trust-Bridge-Watch.io/v1/transfers?bridge_id=$BRIDGE_ID&since=24h"
    ```
 
 4. **Verify RPC Endpoint Connectivity**
@@ -227,7 +227,7 @@ soroban contract invoke \
   -- --reason "Emergency shutdown"
 
 # Notify all stakeholders
-curl -X POST "https://api.bridge-watch.io/v1/notifications/emergency" \
+curl -X POST "https://api.Anchor-trust-Bridge-Watch.io/v1/notifications/emergency" \
   -H "Authorization: Bearer $API_KEY" \
   -d '{"message":"Bridge emergency shutdown","bridge_id":"$BRIDGE_ID"}'
 ```
@@ -299,7 +299,7 @@ curl -X POST "https://api.bridge-watch.io/v1/notifications/emergency" \
 
 ```bash
 # Check relayer status
-curl "https://api.bridge-watch.io/v1/relayer/status?bridge_id=$BRIDGE_ID"
+curl "https://api.Anchor-trust-Bridge-Watch.io/v1/relayer/status?bridge_id=$BRIDGE_ID"
 
 # Check gas prices
 soroban contract invoke --id $BRIDGE_CONTRACT_ID --fn get_gas_price
@@ -359,7 +359,7 @@ nslookup $RPC_HOST
 
 ```bash
 # Get error breakdown
-curl "https://api.bridge-watch.io/v1/metrics/errors?bridge_id=$BRIDGE_ID&since=1h"
+curl "https://api.Anchor-trust-Bridge-Watch.io/v1/metrics/errors?bridge_id=$BRIDGE_ID&since=1h"
 ```
 
 **Resolution**:
@@ -414,16 +414,16 @@ Key log patterns to monitor:
 
 ### Contact Information
 
-- **Operations Team**: ops@bridge-watch.io
-- **Security Team**: security@bridge-watch.io
+- **Operations Team**: ops@Anchor-trust-Bridge-Watch.io
+- **Security Team**: security@Anchor-trust-Bridge-Watch.io
 - **On-call Hotline**: +1-555-BRIDGE-0
-- **Status Page**: https://status.bridge-watch.io
+- **Status Page**: https://status.Anchor-trust-Bridge-Watch.io
 
 ### Community Resources
 
-- **Operator Forum**: https://forum.bridge-watch.io
-- **Discord**: https://discord.gg/bridge-watch
-- **GitHub Issues**: https://github.com/bridge-watch/issues
+- **Operator Forum**: https://forum.Anchor-trust-Bridge-Watch.io
+- **Discord**: https://Anchor-trust/Anchor-trust-Bridge-Watch
+- **GitHub Issues**: https://Anchor-trust/Anchor-trust-Bridge-Watch/issues
 
 ---
 

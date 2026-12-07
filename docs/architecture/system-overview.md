@@ -1,10 +1,10 @@
 # System Overview
 
-High-level architecture of Stellar Bridge Watch, describing the major components and their interactions.
+High-level architecture of Stellar Anchor-trust-Bridge-Watch, describing the major components and their interactions.
 
 ## Architecture Pattern
 
-Bridge Watch follows a **multi-tier architecture** with event-driven processing:
+Anchor-trust-Bridge-Watch follows a **multi-tier architecture** with event-driven processing:
 
 - **Presentation Tier** — React 18 SPA served by Nginx
 - **Application Tier** — Fastify REST API + WebSocket server + BullMQ workers
@@ -15,7 +15,7 @@ Bridge Watch follows a **multi-tier architecture** with event-driven processing:
 
 ### Backend (Node.js + Fastify)
 
-The backend is the core of Bridge Watch, providing:
+The backend is the core of Anchor-trust-Bridge-Watch, providing:
 
 | Component | Responsibility |
 |-----------|---------------|
@@ -55,7 +55,7 @@ On-chain components deployed to Stellar's Soroban platform:
 
 | Contract | Responsibility |
 |----------|---------------|
-| **Bridge Watch Core** | Asset registry, health scoring, deviation alerts, circuit breaker |
+| **Anchor-trust-Bridge-Watch Core** | Asset registry, health scoring, deviation alerts, circuit breaker |
 | **Transfer State Machine** | Bridge transfer lifecycle management with full audit trail |
 
 **Key design decisions:**

@@ -1,25 +1,25 @@
 # Kubernetes Deployment Example with Health Checks
-# This file demonstrates how to configure Stellar Bridge Watch with health checks
+# This file demonstrates how to configure Stellar Anchor-trust-Bridge-Watch with health checks
 
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: bridge-watch
+  name: Anchor-trust-Bridge-Watch
   labels:
-    app: bridge-watch
+    app: Anchor-trust-Bridge-Watch
 spec:
   replicas: 3
   selector:
     matchLabels:
-      app: bridge-watch
+      app: Anchor-trust-Bridge-Watch
   template:
     metadata:
       labels:
-        app: bridge-watch
+        app: Anchor-trust-Bridge-Watch
     spec:
       containers:
-      - name: bridge-watch
-        image: bridge-watch:latest
+      - name: Anchor-trust-Bridge-Watch
+        image: Anchor-trust-Bridge-Watch:latest
         ports:
         - containerPort: 3001
           name: http
@@ -100,10 +100,10 @@ kind: Service
 metadata:
   name: bridge-watch-service
   labels:
-    app: bridge-watch
+    app: Anchor-trust-Bridge-Watch
 spec:
   selector:
-    app: bridge-watch
+    app: Anchor-trust-Bridge-Watch
   ports:
   - name: http
     port: 80
@@ -117,14 +117,14 @@ kind: Service
 metadata:
   name: bridge-watch-health
   labels:
-    app: bridge-watch
+    app: Anchor-trust-Bridge-Watch
   annotations:
     prometheus.io/scrape: "true"
     prometheus.io/path: "/health/metrics"
     prometheus.io/port: "3001"
 spec:
   selector:
-    app: bridge-watch
+    app: Anchor-trust-Bridge-Watch
   ports:
   - name: http
     port: 3001
@@ -136,13 +136,13 @@ spec:
 apiVersion: monitoring.coreos.com/v1
 kind: ServiceMonitor
 metadata:
-  name: bridge-watch
+  name: Anchor-trust-Bridge-Watch
   labels:
-    app: bridge-watch
+    app: Anchor-trust-Bridge-Watch
 spec:
   selector:
     matchLabels:
-      app: bridge-watch
+      app: Anchor-trust-Bridge-Watch
   endpoints:
   - port: http
     path: /health/metrics
@@ -159,7 +159,7 @@ spec:
   minAvailable: 2
   selector:
     matchLabels:
-      app: bridge-watch
+      app: Anchor-trust-Bridge-Watch
 
 ---
 apiVersion: autoscaling/v2
@@ -170,7 +170,7 @@ spec:
   scaleTargetRef:
     apiVersion: apps/v1
     kind: Deployment
-    name: bridge-watch
+    name: Anchor-trust-Bridge-Watch
   minReplicas: 3
   maxReplicas: 10
   metrics:
@@ -196,7 +196,7 @@ metadata:
 spec:
   podSelector:
     matchLabels:
-      app: bridge-watch
+      app: Anchor-trust-Bridge-Watch
   policyTypes:
   - Ingress
   - Egress
@@ -255,7 +255,7 @@ metadata:
     nginx.ingress.kubernetes.io/health-check-timeout: "5s"
 spec:
   rules:
-  - host: bridge-watch.example.com
+  - host: Anchor-trust-Bridge-Watch.example.com
     http:
       paths:
       - path: /

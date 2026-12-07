@@ -5,7 +5,7 @@
 # Creates a compressed pg_dump of the TimescaleDB schema (structure + data)
 # and uploads it to configured cloud storage (S3-compatible).
 #
-# Required environment variables (matching Bridge-Watch's .env.example convention):
+# Required environment variables (matching Anchor-trust-Bridge-Watch's .env.example convention):
 #   POSTGRES_HOST, POSTGRES_PORT, POSTGRES_DB, POSTGRES_USER, POSTGRES_PASSWORD
 #   BACKUP_S3_BUCKET                                 - target bucket
 #   BACKUP_S3_PREFIX                                 - optional key prefix (default: "db-backups")

@@ -1,6 +1,6 @@
-# Bridge-Watch Incident Response Runbook
+# Anchor-trust-Bridge-Watch Incident Response Runbook
 
-This runbook outlines operational response procedures, severity classifications, escalation workflows, emergency circuit breaker procedures, communication templates, and post-incident review checklists for the Stellar Bridge-Watch monitoring infrastructure.
+This runbook outlines operational response procedures, severity classifications, escalation workflows, emergency circuit breaker procedures, communication templates, and post-incident review checklists for the Stellar Anchor-trust-Bridge-Watch monitoring infrastructure.
 
 ---
 
@@ -42,7 +42,7 @@ flowchart TD
 
 ## 3. Circuit Breaker Emergency Trigger & Reset Procedures
 
-The Bridge-Watch on-chain and off-chain circuit breaker mechanisms protect bridge assets by suspending bridge transactions upon anomaly detection.
+The Anchor-trust-Bridge-Watch on-chain and off-chain circuit breaker mechanisms protect bridge assets by suspending bridge transactions upon anomaly detection.
 
 ### 3.1 Triggering an Emergency Pause
 

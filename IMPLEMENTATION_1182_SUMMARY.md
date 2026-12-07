@@ -10,7 +10,7 @@
 
 ## Executive Summary
 
-Successfully implemented a production-grade Database Connection Pool Dashboard for Bridge Watch that provides:
+Successfully implemented a production-grade Database Connection Pool Dashboard for Anchor-trust-Bridge-Watch that provides:
 
 - **Real-time metrics** collection every 5 seconds
 - **Historical analysis** with 30-day retention

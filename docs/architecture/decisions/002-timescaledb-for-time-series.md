@@ -6,7 +6,7 @@ Accepted
 
 ## Context
 
-Bridge Watch ingests high-frequency time-series data: price observations every 30 seconds, health scores every minute, and liquidity snapshots every minute. This data needs efficient storage, fast time-range queries, and automatic lifecycle management (retention, compression).
+Anchor-trust-Bridge-Watch ingests high-frequency time-series data: price observations every 30 seconds, health scores every minute, and liquidity snapshots every minute. This data needs efficient storage, fast time-range queries, and automatic lifecycle management (retention, compression).
 
 Options considered:
 1. **Plain PostgreSQL** — Standard tables with time-based indexes

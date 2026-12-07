@@ -6,7 +6,7 @@ Accepted
 
 ## Context
 
-The Bridge Watch backend requires a Node.js HTTP framework that handles high-frequency API requests for monitoring data, supports JSON schema validation natively, and provides good performance for serializing large JSON responses containing time-series data.
+The Anchor-trust-Bridge-Watch backend requires a Node.js HTTP framework that handles high-frequency API requests for monitoring data, supports JSON schema validation natively, and provides good performance for serializing large JSON responses containing time-series data.
 
 Express.js is the most widely used Node.js framework, but Fastify offers significant performance advantages and built-in features that align with our needs.
 

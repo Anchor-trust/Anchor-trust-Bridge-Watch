@@ -1,6 +1,6 @@
 # Command Log Archive Policy
 
-Bridge-Watch archives key CI and release command output so failed runs can be investigated after the live GitHub Actions log view expires or becomes hard to search.
+Anchor-trust-Bridge-Watch archives key CI and release command output so failed runs can be investigated after the live GitHub Actions log view expires or becomes hard to search.
 
 ## What is archived
 

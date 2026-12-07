@@ -2,7 +2,7 @@
 
 ## Overview
 
-This document provides a comprehensive reference for all error codes returned by the Bridge Watch API. Each error includes the code, HTTP status, description, common causes, and resolution steps.
+This document provides a comprehensive reference for all error codes returned by the Anchor-trust-Bridge-Watch API. Each error includes the code, HTTP status, description, common causes, and resolution steps.
 
 Error codes follow the pattern: `CATEGORY_SPECIFIC_ERROR`
 
@@ -30,7 +30,7 @@ All errors follow this JSON structure:
   "severity": "error",
   "category": "validation",
   "retryGuidance": "Wait 60 seconds before retrying",
-  "documentationUrl": "https://docs.bridge-watch.example.com/errors/ERROR_CODE"
+  "documentationUrl": "https://docs.Anchor-trust-Bridge-Watch.example.com/errors/ERROR_CODE"
 }
 ```
 
@@ -742,9 +742,9 @@ Error codes removed in previous versions:
 ## Getting Help
 
 For questions about error codes:
-- Documentation: https://docs.bridge-watch.example.com/errors
-- GitHub Issues: https://github.com/StellaBridge/Bridge-Watch/issues
-- Support: support@bridge-watch.example.com
+- Documentation: https://docs.Anchor-trust-Bridge-Watch.example.com/errors
+- GitHub Issues: https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/issues
+- Support: support@Anchor-trust-Bridge-Watch.example.com
 
 When reporting errors, include:
 - Error code and message

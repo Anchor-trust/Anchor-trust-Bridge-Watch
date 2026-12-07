@@ -1,6 +1,6 @@
 # Contract Configuration History
 
-Bridge Watch stores an append-only audit log for contract configuration changes in the Soroban core contract.
+Anchor-trust-Bridge-Watch stores an append-only audit log for contract configuration changes in the Soroban core contract.
 
 ## What is recorded
 

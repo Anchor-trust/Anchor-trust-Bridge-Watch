@@ -2,18 +2,18 @@
 
 ## Overview
 
-This document defines the versioning strategy for the Bridge Watch API, including guidelines for introducing new versions, deprecating old endpoints, and managing breaking changes.
+This document defines the versioning strategy for the Anchor-trust-Bridge-Watch API, including guidelines for introducing new versions, deprecating old endpoints, and managing breaking changes.
 
 ## Current Strategy
 
 ### URL Prefix Versioning
 
-Bridge Watch uses URL prefix versioning for the REST API:
+Anchor-trust-Bridge-Watch uses URL prefix versioning for the REST API:
 
 ```
-https://api.bridge-watch.example.com/api/v1/assets
-https://api.bridge-watch.example.com/api/v1/bridges
-https://api.bridge-watch.example.com/api/v1/transactions
+https://api.Anchor-trust-Bridge-Watch.example.com/api/v1/assets
+https://api.Anchor-trust-Bridge-Watch.example.com/api/v1/bridges
+https://api.Anchor-trust-Bridge-Watch.example.com/api/v1/transactions
 ```
 
 The version is embedded in the URL path immediately after `/api/`. This approach provides:
@@ -98,7 +98,7 @@ Once a new version is released, the previous version will be maintained for a mi
    ```http
    Deprecation: true
    Sunset: Sat, 31 Dec 2027 23:59:59 GMT
-   Link: <https://docs.bridge-watch.example.com/migration/v1-to-v2>; rel="deprecation"
+   Link: <https://docs.Anchor-trust-Bridge-Watch.example.com/migration/v1-to-v2>; rel="deprecation"
    ```
 
 3. **Warning Period** (Months 1-6)
@@ -131,7 +131,7 @@ Dashboard URL: `/grafana/d/api-deprecation`
 
 ### Within a Major Version
 
-Within a major version (e.g., all v1.x releases), Bridge Watch guarantees:
+Within a major version (e.g., all v1.x releases), Anchor-trust-Bridge-Watch guarantees:
 
 1. **Additive Changes Only**
    - New endpoints can be added
@@ -165,7 +165,7 @@ WebSocket connections are versioned separately from the REST API due to their st
 Clients specify the desired protocol version during the WebSocket handshake:
 
 ```javascript
-const ws = new WebSocket('wss://api.bridge-watch.example.com/ws?version=1');
+const ws = new WebSocket('wss://api.Anchor-trust-Bridge-Watch.example.com/ws?version=1');
 ```
 
 ### Version Compatibility
@@ -188,7 +188,7 @@ Example deprecation message:
   "subtype": "deprecated",
   "message": "WebSocket protocol v1 is deprecated and will be removed on 2027-12-31",
   "sunset": "2027-12-31T23:59:59Z",
-  "migration_guide": "https://docs.bridge-watch.example.com/ws/v1-to-v2"
+  "migration_guide": "https://docs.Anchor-trust-Bridge-Watch.example.com/ws/v1-to-v2"
 }
 ```
 
@@ -226,7 +226,7 @@ For detailed WebSocket protocol specification, see [websocket-protocol.md](./web
 Clients can optionally specify version preference via header:
 
 ```http
-Accept: application/vnd.bridge-watch.v1+json
+Accept: application/vnd.Anchor-trust-Bridge-Watch.v1+json
 ```
 
 However, URL-based versioning takes precedence. Header-based version negotiation is supported for advanced use cases but not required.
@@ -255,7 +255,7 @@ Each new version release includes:
 
 ### Tools
 
-Bridge Watch provides:
+Anchor-trust-Bridge-Watch provides:
 - API compatibility checker tool
 - Request/response diff tool
 - Mock endpoints for testing migrations
@@ -263,10 +263,10 @@ Bridge Watch provides:
 
 ### Support Channels
 
-- Documentation: https://docs.bridge-watch.example.com
-- Migration Guide: https://docs.bridge-watch.example.com/migration
-- GitHub Discussions: https://github.com/StellaBridge/Bridge-Watch/discussions
-- Email Support: api-support@bridge-watch.example.com
+- Documentation: https://docs.Anchor-trust-Bridge-Watch.example.com
+- Migration Guide: https://docs.Anchor-trust-Bridge-Watch.example.com/migration
+- GitHub Discussions: https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/discussions
+- Email Support: api-support@Anchor-trust-Bridge-Watch.example.com
 
 ## Version Metadata Endpoint
 
@@ -313,4 +313,4 @@ All API changes are documented in the [CHANGELOG.md](../CHANGELOG.md) with versi
 For questions about API versioning or to provide feedback, please:
 - Open a GitHub issue
 - Join the discussion in GitHub Discussions
-- Contact the API team at api-support@bridge-watch.example.com
+- Contact the API team at api-support@Anchor-trust-Bridge-Watch.example.com

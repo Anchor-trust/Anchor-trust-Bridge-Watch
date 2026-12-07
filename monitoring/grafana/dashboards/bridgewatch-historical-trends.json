@@ -2,8 +2,8 @@
   "dashboard": {
     "id": null,
     "uid": "bridgewatch-historical-trends",
-    "title": "Bridge Watch - Historical Trends (Template)",
-    "tags": ["bridge-watch", "template", "trends"],
+    "title": "Anchor-trust-Bridge-Watch - Historical Trends (Template)",
+    "tags": ["Anchor-trust-Bridge-Watch", "template", "trends"],
     "timezone": "browser",
     "schemaVersion": 39,
     "version": 1,

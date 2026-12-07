@@ -1,6 +1,6 @@
 # Data Validation Pipeline Documentation
 
-This document describes the comprehensive data validation pipeline implemented for Stellar Bridge Watch to ensure data quality and consistency before storage and processing.
+This document describes the comprehensive data validation pipeline implemented for Stellar Anchor-trust-Bridge-Watch to ensure data quality and consistency before storage and processing.
 
 ## Overview
 

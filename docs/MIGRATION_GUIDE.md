@@ -1,6 +1,6 @@
 # Database Migration Guide
 
-Bridge Watch uses **Knex.js** as its migration and query-builder layer on top of
+Anchor-trust-Bridge-Watch uses **Knex.js** as its migration and query-builder layer on top of
 PostgreSQL 15 + TimescaleDB. This guide covers every aspect of working with the
 migration system — from daily development to production deployments.
 

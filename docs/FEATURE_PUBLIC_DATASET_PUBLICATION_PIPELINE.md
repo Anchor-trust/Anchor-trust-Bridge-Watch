@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Public Dataset Publication Pipeline enables Bridge Watch to publish aggregated bridge, liquidity, and analytics data as public datasets for community use and external integrations.
+The Public Dataset Publication Pipeline enables Anchor-trust-Bridge-Watch to publish aggregated bridge, liquidity, and analytics data as public datasets for community use and external integrations.
 
 ## API Endpoints
 

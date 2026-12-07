@@ -1,6 +1,6 @@
 # Local Development Guide
 
-This guide walks you through running the full Bridge Watch stack locally, from first clone to a working dev environment.
+This guide walks you through running the full Anchor-trust-Bridge-Watch stack locally, from first clone to a working dev environment.
 
 ---
 
@@ -58,8 +58,8 @@ If you prefer to do things manually, follow the sections below.
 
 ```bash
 # Fork on GitHub first, then:
-git clone https://github.com/<your-username>/Bridge-Watch.git
-cd Bridge-Watch
+git clone https://github.com/<your-username>/Anchor-trust-Bridge-Watch.git
+cd Anchor-trust-Bridge-Watch
 git checkout -b feature/your-branch-name
 ```
 

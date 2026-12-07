@@ -225,7 +225,7 @@ Add a scrape configuration if needed:
 
 ```yaml
 scrape_configs:
-  - job_name: 'bridge-watch'
+  - job_name: 'Anchor-trust-Bridge-Watch'
     static_configs:
       - targets: ['localhost:3000']
     scrape_interval: 15s

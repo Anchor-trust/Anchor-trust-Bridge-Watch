@@ -2,9 +2,9 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: bridge-watch-backend
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
   labels:
-    app.kubernetes.io/name: bridge-watch
+    app.kubernetes.io/name: Anchor-trust-Bridge-Watch
     app.kubernetes.io/component: backend
 spec:
   replicas: 2
@@ -17,7 +17,7 @@ spec:
         app: bridge-watch-backend
         app.kubernetes.io/component: backend
     spec:
-      serviceAccountName: bridge-watch
+      serviceAccountName: Anchor-trust-Bridge-Watch
       # Spreads replicas across zones so a single zone/node-pool failure or a
       # cluster node drain can't take down every backend pod at once — the
       # PodDisruptionBudget below only protects against voluntary

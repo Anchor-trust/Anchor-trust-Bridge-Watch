@@ -65,19 +65,19 @@
 - **Branch Name**: `feature/contract-asset-restore`
 - **Commit Hash**: `259332c`
 - **Commit Message**: feat: add asset restore function (#524)
-- **Remote**: origin (https://github.com/Amas-01/Bridge-Watch)
+- **Remote**: origin (https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch)
 
 ### Next Steps: Open PR on GitHub
 
 #### Option 1: Using GitHub Web Interface (Recommended)
-1. Open: https://github.com/Amas-01/Bridge-Watch/pull/new/feature/contract-asset-restore
+1. Open: https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/pull/new/feature/contract-asset-restore
 2. GitHub will automatically pre-populate the PR template
 3. Copy the content from `PR_DESCRIPTION_ISSUE_524.md` into the PR description
 4. Select "Create pull request"
 
 #### Option 2: Using GitHub CLI
 ```bash
-cd /home/stealth_dev/Documents/PROJECTS/DRIPS\ PROJECT/task\ 12-stellabridge/Bridge-Watch
+cd /home/stealth_dev/Documents/PROJECTS/DRIPS\ PROJECT/task\ Anchor-trust/Anchor-trust-Bridge-Watch
 gh pr create \
   --title "feat: add asset restore function (#524)" \
   --body-file PR_DESCRIPTION_ISSUE_524.md \

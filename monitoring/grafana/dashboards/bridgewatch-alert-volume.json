@@ -2,8 +2,8 @@
   "dashboard": {
     "id": null,
     "uid": "bridgewatch-alert-volume",
-    "title": "Bridge Watch - Alert Volume (Template)",
-    "tags": ["bridge-watch", "template", "alerts"],
+    "title": "Anchor-trust-Bridge-Watch - Alert Volume (Template)",
+    "tags": ["Anchor-trust-Bridge-Watch", "template", "alerts"],
     "timezone": "browser",
     "schemaVersion": 39,
     "version": 1,

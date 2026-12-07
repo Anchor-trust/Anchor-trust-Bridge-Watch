@@ -1,16 +1,16 @@
-# Bridge-Watch API Authentication & Access Control Guide
+# Anchor-trust-Bridge-Watch API Authentication & Access Control Guide
 
-This guide describes the authentication architecture, permission model, rate limiting tiers, and operational key management workflows for the Stellar Bridge-Watch platform.
+This guide describes the authentication architecture, permission model, rate limiting tiers, and operational key management workflows for the Stellar Anchor-trust-Bridge-Watch platform.
 
 ---
 
 ## Overview
 
-Bridge-Watch supports dual authentication mechanisms:
+Anchor-trust-Bridge-Watch supports dual authentication mechanisms:
 1. **API Keys (`x-api-key`)**: Cryptographically hashed tokens (`bwk_live_...`) designed for backend integrations, daemon services, cron workers, and automated monitoring pipelines.
 2. **OAuth2 / Bearer Tokens (`Authorization: Bearer <jwt>`)**: Short-lived JSON Web Tokens for user sessions and OAuth2 client-credential workflows.
 
-All incoming requests are evaluated by the authentication middleware ([backend/src/api/middleware/auth.ts](file:///Users/user/Documents/Code/Bridge-Watch/backend/src/api/middleware/auth.ts)) prior to route dispatching.
+All incoming requests are evaluated by the authentication middleware ([backend/src/api/middleware/auth.ts](file:///Users/user/Documents/Anchor-trust/Anchor-trust-Bridge-Watch/backend/src/api/middleware/auth.ts)) prior to route dispatching.
 
 ---
 
@@ -88,7 +88,7 @@ curl -X POST https://api.bridgewatch.stellar.org/api/v1/api-keys \
 
 ## Scope & Permission Model
 
-Bridge-Watch implements role and scope-based access control (RBAC). Routes specify required scopes; keys must possess either the specific scope or the administrative wildcard (`*`).
+Anchor-trust-Bridge-Watch implements role and scope-based access control (RBAC). Routes specify required scopes; keys must possess either the specific scope or the administrative wildcard (`*`).
 
 ### Common Scopes
 
@@ -110,7 +110,7 @@ Bridge-Watch implements role and scope-based access control (RBAC). Routes speci
 
 ## Rate Limit Tiers
 
-Bridge-Watch enforces rate limits per minute per authenticated key using a sliding window counter algorithm ([backend/src/services/slidingWindowRateLimit.service.ts](file:///Users/user/Documents/Code/Bridge-Watch/backend/src/services/slidingWindowRateLimit.service.ts)).
+Anchor-trust-Bridge-Watch enforces rate limits per minute per authenticated key using a sliding window counter algorithm ([backend/src/services/slidingWindowRateLimit.service.ts](file:///Users/user/Documents/Anchor-trust/Anchor-trust-Bridge-Watch/backend/src/services/slidingWindowRateLimit.service.ts)).
 
 | Tier Level | Default Rate Limit | Recommended Use Case |
 | :--- | :--- | :--- |
@@ -139,13 +139,13 @@ When limits are exceeded, the API responds with `429 Too Many Requests`:
 
 ## Key Rotation Procedure
 
-To prevent service downtime during credential updates, Bridge-Watch supports zero-downtime key rotation.
+To prevent service downtime during credential updates, Anchor-trust-Bridge-Watch supports zero-downtime key rotation.
 
 ```mermaid
 sequenceDiagram
     participant Client as External Service
     participant Admin as Security Admin
-    participant API as Bridge-Watch API
+    participant API as Anchor-trust-Bridge-Watch API
     participant DB as Postgres Datastore
 
     Admin->>API: POST /api/v1/api-keys/:id/rotate

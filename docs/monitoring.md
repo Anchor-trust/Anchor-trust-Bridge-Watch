@@ -19,7 +19,7 @@ Issue scope: build a production-ready baseline for monitoring, alerting, logs, t
    - `cd monitoring && docker compose up -d`
 2. Start backend application.
 3. Confirm Prometheus targets are healthy.
-4. Open Grafana and verify `Bridge Watch Observability Overview` dashboard.
+4. Open Grafana and verify `Anchor-trust-Bridge-Watch Observability Overview` dashboard.
 5. Validate uptime probes (`probe_success`).
 6. Trigger a synthetic alert and verify Alertmanager route.
 

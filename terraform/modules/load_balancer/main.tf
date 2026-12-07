@@ -31,7 +31,7 @@ variable "certificate_arn" {
 resource "aws_security_group" "alb" {
   name        = "bridge-watch-${var.environment}-alb-sg"
   vpc_id      = var.vpc_id
-  description = "Security group for Bridge Watch Load Balancer"
+  description = "Security group for Anchor-trust-Bridge-Watch Load Balancer"
 
   ingress {
     from_port   = 80

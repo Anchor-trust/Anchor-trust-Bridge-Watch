@@ -6,7 +6,7 @@ Closes #76
 
 ## Overview
 
-This implementation provides a comprehensive CI/CD pipeline for Stellar Bridge Watch using GitHub Actions, covering automated testing, building, security scanning, and deployment automation.
+This implementation provides a comprehensive CI/CD pipeline for Stellar Anchor-trust-Bridge-Watch using GitHub Actions, covering automated testing, building, security scanning, and deployment automation.
 
 ## Files Created/Modified
 
@@ -277,10 +277,10 @@ git push origin v0.1.0
 Add to README.md (already added):
 
 ```markdown
-[![CI](https://github.com/StellaBridge/Bridge-Watch/actions/workflows/ci.yml/badge.svg)](https://github.com/StellaBridge/Bridge-Watch/actions/workflows/ci.yml)
-[![Security](https://github.com/StellaBridge/Bridge-Watch/actions/workflows/security.yml/badge.svg)](https://github.com/StellaBridge/Bridge-Watch/actions/workflows/security.yml)
-[![Deploy](https://github.com/StellaBridge/Bridge-Watch/actions/workflows/deploy.yml/badge.svg)](https://github.com/StellaBridge/Bridge-Watch/actions/workflows/deploy.yml)
-[![Code Quality](https://github.com/StellaBridge/Bridge-Watch/actions/workflows/code-quality.yml/badge.svg)](https://github.com/StellaBridge/Bridge-Watch/actions/workflows/code-quality.yml)
+[![CI](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/actions/workflows/ci.yml/badge.svg)](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/actions/workflows/ci.yml)
+[![Security](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/actions/workflows/security.yml/badge.svg)](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/actions/workflows/security.yml)
+[![Deploy](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/actions/workflows/deploy.yml/badge.svg)](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/actions/workflows/deploy.yml)
+[![Code Quality](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/actions/workflows/code-quality.yml/badge.svg)](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/actions/workflows/code-quality.yml)
 ```
 
 ## Next Steps

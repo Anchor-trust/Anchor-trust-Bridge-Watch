@@ -1,6 +1,6 @@
 # Security Architecture
 
-Security model, authentication, authorization, and threat mitigation for Stellar Bridge Watch.
+Security model, authentication, authorization, and threat mitigation for Stellar Anchor-trust-Bridge-Watch.
 
 ## Security Layers
 
@@ -191,7 +191,7 @@ See [Kubernetes Deployment](../deployment/kubernetes-deployment.md) for network 
 ### Docker Network Isolation
 
 In Docker Compose deployments:
-- All services communicate on a private `bridge-watch` network
+- All services communicate on a private `Anchor-trust-Bridge-Watch` network
 - Only necessary ports are exposed to the host
 - Admin tools (PgAdmin, Redis Commander) are behind the `tools` profile in production
 

@@ -2,7 +2,7 @@
 name = "bridge-watch-contracts"
 version = "0.1.0"
 edition = "2021"
-description = "Soroban smart contracts for Stellar Bridge Watch on-chain monitoring"
+description = "Soroban smart contracts for Stellar Anchor-trust-Bridge-Watch on-chain monitoring"
 license = "MIT"
 # Integration tests are listed explicitly below. Several files under tests/ cannot
 # be built as separate crates (dotted file names, or imports of modules that only

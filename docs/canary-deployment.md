@@ -1,6 +1,6 @@
 # Canary Deployment
 
-How Bridge Watch gradually rolls out new versions before promoting to full production traffic.
+How Anchor-trust-Bridge-Watch gradually rolls out new versions before promoting to full production traffic.
 
 ## Overview
 
@@ -15,11 +15,11 @@ The canary workflow (`.github/workflows/canary.yml`) runs after every successful
 
 ```bash
 # Deploy with default 10% canary weight
-gh workflow run canary.yml --repo StellaBridge/Bridge-Watch
+gh workflow run canary.yml --repo Anchor-trust/Anchor-trust-Bridge-Watch
 
 # Deploy with a custom weight and explicit image tag
 gh workflow run canary.yml \
-  --repo StellaBridge/Bridge-Watch \
+  --repo Anchor-trust/Anchor-trust-Bridge-Watch \
   --field canary_weight=20 \
   --field image_tag=abc1234
 ```
@@ -56,7 +56,7 @@ To trigger a manual rollback at any time:
 
 ```bash
 kubectl delete deployment/bridge-watch-canary --ignore-not-found
-kubectl annotate deployment/bridge-watch \
+kubectl annotate Anchor-trust/Anchor-trust-Bridge-Watch \
   nginx.ingress.kubernetes.io/canary-weight="0" --overwrite
 ```
 

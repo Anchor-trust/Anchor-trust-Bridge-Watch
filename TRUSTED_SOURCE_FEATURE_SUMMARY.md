@@ -2,7 +2,7 @@
 
 ## Overview
 
-Successfully implemented a trusted source registry for the Bridge Watch Soroban contract that controls which external addresses are authorized to submit contract data (health scores, price updates, etc.).
+Successfully implemented a trusted source registry for the Anchor-trust-Bridge-Watch Soroban contract that controls which external addresses are authorized to submit contract data (health scores, price updates, etc.).
 
 ## Issue Requirements
 

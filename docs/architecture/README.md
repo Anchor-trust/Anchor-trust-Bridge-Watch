@@ -1,9 +1,6 @@
 # Architecture Documentation
-
-Comprehensive documentation of the Stellar Bridge Watch system architecture, including component interactions, data flows, and design decisions.
-
+Comprehensive documentation of the Stellar Anchor-trust-Bridge-Watch system architecture, including component interactions, data flows, and design decisions.
 ## Table of Contents
-
 | Document | Description |
 |----------|-------------|
 | [System Overview](./system-overview.md) | High-level architecture and component descriptions |
@@ -16,11 +13,8 @@ Comprehensive documentation of the Stellar Bridge Watch system architecture, inc
 | [Security Architecture](./security-architecture.md) | Security model, authentication, and threat mitigation |
 | [Scalability](./scalability.md) | Scaling strategies and performance considerations |
 | [ADR Index](./decisions/) | Architecture Decision Records |
-
 ## Quick Reference
-
 ### Technology Stack
-
 | Layer | Technology | Purpose |
 |-------|-----------|---------|
 | **Backend** | Node.js 20+, TypeScript, Fastify | REST API, WebSocket, job processing |
@@ -31,63 +25,59 @@ Comprehensive documentation of the Stellar Bridge Watch system architecture, inc
 | **Job Queue** | BullMQ | Background task scheduling |
 | **Containerization** | Docker, Docker Compose | Deployment and orchestration |
 | **CI/CD** | GitHub Actions | Automated testing and deployment |
-
 ### High-Level Architecture
-
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
-│                         External Data Sources                       │
-│  ┌──────────────┐  ┌──────────┐  ┌───────────┐  ┌──────────────┐  │
-│  │Stellar Horizon│  │Soroban   │  │Circle API │  │Ethereum RPC  │  │
-│  │   API         │  │  RPC     │  │           │  │(Bridge Verify)│  │
-│  └──────┬───────┘  └────┬─────┘  └─────┬─────┘  └──────┬───────┘  │
+│ External Data Sources │
+│ ┌──────────────┐ ┌──────────┐ ┌───────────┐ ┌──────────────┐ │
+│ │Stellar Horizon│ │Soroban │ │Circle API │ │Ethereum RPC │ │
+│ │ API │ │ RPC │ │ │ │(Bridge Verify)│ │
+│ └──────┬───────┘ └────┬─────┘ └─────┬─────┘ └──────┬───────┘ │
 └─────────┼───────────────┼───────────────┼───────────────┼──────────┘
-          │               │               │               │
-          ▼               ▼               ▼               ▼
+│ │ │ │
+▼ ▼ ▼ ▼
 ┌─────────────────────────────────────────────────────────────────────┐
-│                        Backend (Fastify)                            │
-│                                                                     │
-│  ┌──────────────────┐  ┌───────────────────┐  ┌─────────────────┐  │
-│  │   REST API       │  │  Background Jobs  │  │  WebSocket      │  │
-│  │   Port 3001      │  │  (BullMQ Workers) │  │  Port 3002      │  │
-│  └────────┬─────────┘  └────────┬──────────┘  └────────┬────────┘  │
-│           │                     │                      │            │
-│  ┌────────▼─────────────────────▼──────────────────────▼────────┐  │
-│  │                    Services Layer                             │  │
-│  │  ┌───────┐ ┌───────┐ ┌────────┐ ┌──────────┐ ┌───────────┐  │  │
-│  │  │Health │ │Price  │ │Bridge  │ │Liquidity │ │Alert      │  │  │
-│  │  │Service│ │Service│ │Service │ │Service   │ │Service    │  │  │
-│  │  └───────┘ └───────┘ └────────┘ └──────────┘ └───────────┘  │  │
-│  └──────────────────────────────────────────────────────────────┘  │
+│ Backend (Fastify) │
+│ │
+│ ┌──────────────────┐ ┌───────────────────┐ ┌─────────────────┐ │
+│ │ REST API │ │ Background Jobs │ │ WebSocket │ │
+│ │ Port 3001 │ │ (BullMQ Workers) │ │ Port 3002 │ │
+│ └────────┬─────────┘ └────────┬──────────┘ └────────┬────────┘ │
+│ │ │ │ │
+│ ┌────────▼─────────────────────▼──────────────────────▼────────┐ │
+│ │ Services Layer │ │
+│ │ ┌───────┐ ┌───────┐ ┌────────┐ ┌──────────┐ ┌───────────┐ │ │
+│ │ │Health │ │Price │ │Bridge │ │Liquidity │ │Alert │ │ │
+│ │ │Service│ │Service│ │Service │ │Service │ │Service │ │ │
+│ │ └───────┘ └───────┘ └────────┘ └──────────┘ └───────────┘ │ │
+│ └──────────────────────────────────────────────────────────────┘ │
 └─────────────────────┬──────────────────────┬───────────────────────┘
-                      │                      │
-               ┌──────▼──────┐        ┌──────▼──────┐
-               │ PostgreSQL  │        │   Redis     │
-               │ TimescaleDB │        │   Cache     │
-               │ Port 5432   │        │  Port 6379  │
-               └─────────────┘        └─────────────┘
-
+│ │
+┌──────▼──────┐ ┌──────▼──────┐
+│ PostgreSQL │ │ Redis │
+│ TimescaleDB │ │ Cache │
+│ Port 5432 │ │ Port 6379 │
+└─────────────┘ └─────────────┘
 ┌─────────────────────────────────────────────────────────────────────┐
-│                       Frontend (React 18)                           │
-│                                                                     │
-│  ┌───────────┐  ┌────────────┐  ┌──────────────┐  ┌────────────┐  │
-│  │ Dashboard │  │ Analytics  │  │ Bridge View  │  │  Settings  │  │
-│  │           │  │            │  │              │  │            │  │
-│  └───────────┘  └────────────┘  └──────────────┘  └────────────┘  │
-│                                                                     │
-│  State: Zustand + React Query    Styling: TailwindCSS               │
-│  Charts: Recharts                Routing: React Router v6           │
+│ Frontend (React 18) │
+│ │
+│ ┌───────────┐ ┌────────────┐ ┌──────────────┐ ┌────────────┐ │
+│ │ Dashboard │ │ Analytics │ │ Bridge View │ │ Settings │ │
+│ │ │ │ │ │ │ │ │ │
+│ └───────────┘ └────────────┘ └──────────────┘ └────────────┘ │
+│ │
+│ State: Zustand + React Query Styling: TailwindCSS │
+│ Charts: Recharts Routing: React Router v6 │
 └─────────────────────────────────────────────────────────────────────┘
-
 ┌─────────────────────────────────────────────────────────────────────┐
-│                   Soroban Smart Contracts (Rust)                    │
-│                                                                     │
-│  ┌──────────────────┐  ┌───────────────────────────────────────┐   │
-│  │ Bridge Watch Core│  │ Transfer State Machine                │   │
-│  │ - Asset Registry │  │ - Bridge transfer lifecycle           │   │
-│  │ - Health Scores  │  │ - State: Initiated → Completed/Failed│   │
-│  │ - Circuit Breaker│  │ - Audit trail logging                 │   │
-│  │ - Alert System   │  │ - Escrow management                  │   │
-│  └──────────────────┘  └───────────────────────────────────────┘   │
+│ Soroban Smart Contracts (Rust) │
+│ │
+│ ┌──────────────────┐ ┌───────────────────────────────────────┐ │
+│ │ Anchor-trust-Bridge-Watch Core│ │ Transfer State Machine │ │
+│ │ - Asset Registry │ │ - Bridge transfer lifecycle │ │
+│ │ - Health Scores │ │ - State: Initiated → Completed/Failed│ │
+│ │ - Circuit Breaker│ │ - Audit trail logging │ │
+│ │ - Alert System │ │ - Escrow management │ │
+│ └──────────────────┘ └───────────────────────────────────────┘ │
 └─────────────────────────────────────────────────────────────────────┘
 ```

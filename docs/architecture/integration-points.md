@@ -1,14 +1,14 @@
 # Integration Points
 
-External service integrations and data source connections for Stellar Bridge Watch.
+External service integrations and data source connections for Stellar Anchor-trust-Bridge-Watch.
 
 ## Overview
 
-Bridge Watch integrates with multiple external systems to collect, verify, and enrich monitoring data:
+Anchor-trust-Bridge-Watch integrates with multiple external systems to collect, verify, and enrich monitoring data:
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                     Bridge Watch Backend                        │
+│                     Anchor-trust-Bridge-Watch Backend                        │
 │                                                                 │
 │  ┌───────────────────────────────────────────────────────────┐  │
 │  │                   Integration Layer                       │  │
@@ -124,7 +124,7 @@ Bridge Watch integrates with multiple external systems to collect, verify, and e
 
 ## DEX Liquidity Sources
 
-Bridge Watch aggregates liquidity across multiple Stellar DEXes:
+Anchor-trust-Bridge-Watch aggregates liquidity across multiple Stellar DEXes:
 
 | DEX | Integration Method | Data Collected |
 |-----|-------------------|----------------|

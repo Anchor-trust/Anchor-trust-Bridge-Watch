@@ -2,11 +2,11 @@
 
 ## Overview
 
-This guide provides recommendations for scaling Bridge Watch horizontally to handle increased traffic and workload. It covers backend API scaling, worker scaling, database replication, Redis clustering, and frontend CDN strategies.
+This guide provides recommendations for scaling Anchor-trust-Bridge-Watch horizontally to handle increased traffic and workload. It covers backend API scaling, worker scaling, database replication, Redis clustering, and frontend CDN strategies.
 
 ## Architecture Overview
 
-Bridge Watch follows a microservices-inspired architecture with these scalable components:
+Anchor-trust-Bridge-Watch follows a microservices-inspired architecture with these scalable components:
 
 ```
 ┌─────────────────┐
@@ -73,7 +73,7 @@ spec:
     spec:
       containers:
       - name: api
-        image: bridge-watch/api:latest
+        image: Anchor-trust-Bridge-Watch/api:latest
         ports:
         - containerPort: 3000
         resources:
@@ -158,7 +158,7 @@ Use a Layer 7 (HTTP) load balancer with these settings:
 
 ### Worker Architecture
 
-Bridge Watch uses BullMQ for background job processing:
+Anchor-trust-Bridge-Watch uses BullMQ for background job processing:
 
 ```
 ┌──────────────┐
@@ -238,7 +238,7 @@ spec:
     spec:
       containers:
       - name: worker
-        image: bridge-watch/worker:latest
+        image: Anchor-trust-Bridge-Watch/worker:latest
         env:
         - name: WORKER_TYPE
           value: "price-updates"
@@ -701,7 +701,7 @@ export const options = {
 };
 
 export default function () {
-  const res = http.get('https://api.bridge-watch.example.com/api/v1/assets');
+  const res = http.get('https://api.Anchor-trust-Bridge-Watch.example.com/api/v1/assets');
   check(res, {
     'status is 200': (r) => r.status === 200,
     'response time < 500ms': (r) => r.timings.duration < 500,
@@ -737,6 +737,6 @@ kubectl exec -it postgres-primary -- pg_ctl stop -m fast
 ## Support
 
 For scaling assistance:
-- Architecture review: architecture@bridge-watch.example.com
-- DevOps support: devops@bridge-watch.example.com
-- GitHub Discussions: https://github.com/StellaBridge/Bridge-Watch/discussions
+- Architecture review: architecture@Anchor-trust-Bridge-Watch.example.com
+- DevOps support: devops@Anchor-trust-Bridge-Watch.example.com
+- GitHub Discussions: https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/discussions

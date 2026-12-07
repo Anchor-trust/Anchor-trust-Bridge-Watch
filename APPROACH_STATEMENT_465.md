@@ -234,7 +234,7 @@ Based on reconnaissance, the ownership model will support:
 
 ## Summary
 
-This implementation follows all existing patterns in the Bridge-Watch codebase:
+This implementation follows all existing patterns in the Anchor-trust-Bridge-Watch codebase:
 - Knex migrations with UUID primary keys and snake_case columns
 - Class-based services with transaction-wrapped multi-table writes
 - Fastify routes with Zod validation and `authMiddleware()`

@@ -2,7 +2,7 @@
 
 ## 1. Purpose and Scope
 
-This playbook defines the end-to-end procedure for rotating every secret used by the Bridge Watch platform — a cross-chain asset health monitoring system built on Stellar and Soroban. It covers pre-rotation preparation, per-secret rotation steps, service impact expectations, rollback procedures, audit requirements, and the emergency path for a confirmed compromise.
+This playbook defines the end-to-end procedure for rotating every secret used by the Anchor-trust-Bridge-Watch platform — a cross-chain asset health monitoring system built on Stellar and Soroban. It covers pre-rotation preparation, per-secret rotation steps, service impact expectations, rollback procedures, audit requirements, and the emergency path for a confirmed compromise.
 
 **In scope:**
 - All secrets used by the backend API, BullMQ workers, reserve verification worker, and monitoring stack
@@ -77,11 +77,11 @@ Complete all items below before starting any rotation. Do not proceed if a block
    ```
 4. Update the secret in the appropriate storage location:
    - **Docker / local:** Replace `POSTGRES_PASSWORD` in `.env`.
-   - **Kubernetes:** `kubectl create secret generic bridge-watch-secrets --namespace bridge-watch --from-literal=postgres-password=<new-password> --dry-run=client -o yaml | kubectl apply -f -`
+   - **Kubernetes:** `kubectl create secret generic bridge-watch-secrets --namespace Anchor-trust-Bridge-Watch --from-literal=postgres-password=<new-password> --dry-run=client -o yaml | kubectl apply -f -`
    - **Cloud Secret Manager:** Update the secret version via the cloud provider console or CLI.
 5. Perform a rolling restart of the backend service to pick up the new credential:
    - **Docker Compose:** `docker compose restart backend`
-   - **Kubernetes:** `kubectl rollout restart deployment/bridge-watch-backend -n bridge-watch`
+   - **Kubernetes:** `kubectl rollout restart deployment/bridge-watch-backend -n Anchor-trust-Bridge-Watch`
 6. Verify backend health: `curl http://<host>:3001/health/detailed`
 7. Confirm no database authentication errors appear in the backend logs for 5 minutes.
 8. Revoke the old password session if the database supports it (PostgreSQL terminates existing connections on password change automatically).
@@ -109,7 +109,7 @@ Complete all items below before starting any rotation. Do not proceed if a block
 4. Update `REDIS_PASSWORD` in all secret storage locations (same sequence as SEC-01 step 4).
 5. Restart the backend service and BullMQ workers:
    - **Docker Compose:** `docker compose restart backend`
-   - **Kubernetes:** `kubectl rollout restart deployment/bridge-watch-backend -n bridge-watch`
+   - **Kubernetes:** `kubectl rollout restart deployment/bridge-watch-backend -n Anchor-trust-Bridge-Watch`
 6. Monitor BullMQ queue health — ensure jobs resume processing and no `NOAUTH` errors appear in logs.
 7. Verify rate-limit counters are still functional by making a request and checking `X-RateLimit-Remaining` headers.
 
@@ -123,7 +123,7 @@ Complete all items below before starting any rotation. Do not proceed if a block
 4. Update `CIRCLE_API_KEY` in all secret storage locations.
 5. Restart the reserve verification worker:
    - **Docker Compose:** `docker compose restart worker`
-   - **Kubernetes:** `kubectl rollout restart deployment/bridge-watch-worker -n bridge-watch`
+   - **Kubernetes:** `kubectl rollout restart deployment/bridge-watch-worker -n Anchor-trust-Bridge-Watch`
 6. Verify the worker successfully calls the Circle API by checking worker logs for a successful reserve fetch within 5 minutes.
 7. Revoke the old key in the Circle Developer Console.
 8. Confirm no Circle API errors appear in logs for 10 minutes after revocation.
@@ -155,7 +155,7 @@ This is the most operationally complex rotation because it involves an on-chain 
    Wait or manually drain if active jobs are present.
 2. **Pause the worker** for the affected bridge:
    - **Docker Compose:** `docker compose stop worker`
-   - **Kubernetes:** `kubectl scale deployment/bridge-watch-worker --replicas=0 -n bridge-watch`
+   - **Kubernetes:** `kubectl scale deployment/bridge-watch-worker --replicas=0 -n Anchor-trust-Bridge-Watch`
 3. **Generate a new Stellar keypair** using the Stellar Lab or the Soroban CLI:
    ```bash
    soroban keys generate new-operator-key --network mainnet
@@ -179,7 +179,7 @@ This is the most operationally complex rotation because it involves an on-chain 
 6. Update `OPERATOR_SECRET_<BRIDGE_ID>` in all secret storage locations with the new private key.
 7. **Resume the worker:**
    - **Docker Compose:** `docker compose start worker`
-   - **Kubernetes:** `kubectl scale deployment/bridge-watch-worker --replicas=1 -n bridge-watch`
+   - **Kubernetes:** `kubectl scale deployment/bridge-watch-worker --replicas=1 -n Anchor-trust-Bridge-Watch`
 8. Monitor worker logs to confirm the next scheduled commitment transaction is submitted and confirmed successfully.
 9. Verify the on-chain commitment by querying the contract's latest commitment record for the bridge.
 10. After successful verification, ensure the old private key is deleted from all non-vault locations.
@@ -249,7 +249,7 @@ Platform API keys are managed through the admin API endpoint, not through enviro
 ### 4.9 Alertmanager Integration Keys (SEC-10, SEC-11 — Slack and PagerDuty)
 
 1. **Slack:** In the Slack app management console, rotate or generate a new incoming webhook URL for the `#alerts-critical` and `#alerts-warning` channels.
-2. **PagerDuty:** In PagerDuty, navigate to **Services** > **Integrations** and regenerate the integration key for the Bridge Watch service.
+2. **PagerDuty:** In PagerDuty, navigate to **Services** > **Integrations** and regenerate the integration key for the Anchor-trust-Bridge-Watch service.
 3. Update the values in `monitoring/alertmanager.yml` or, if templated at deploy time, in the secret manager.
 4. Reload Alertmanager configuration:
    ```bash

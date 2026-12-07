@@ -49,7 +49,7 @@ export interface ClientRetryConfig {
  *
  * @example
  * ```ts
- * import { BridgeWatchContractSdk } from "@bridge-watch/contract-sdk";
+ * import { BridgeWatchContractSdk } from "@Anchor-trust-Bridge-Watch/contract-sdk";
  * import * as StellarSdk from "@stellar/stellar-sdk";
  *
  * const client = new BridgeWatchContractSdk({
@@ -82,7 +82,7 @@ export class BridgeWatchContractSdk {
    *
    * @example
    * ```ts
-   * import { BridgeWatchContractSdk } from "@bridge-watch/contract-sdk";
+   * import { BridgeWatchContractSdk } from "@Anchor-trust-Bridge-Watch/contract-sdk";
    * import * as StellarSdk from "@stellar/stellar-sdk";
    *
    * // Initializing with custom retryConfig:

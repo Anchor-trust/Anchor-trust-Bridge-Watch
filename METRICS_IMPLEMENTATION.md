@@ -2,7 +2,7 @@
 
 ## Overview
 
-This document describes the implementation of the comprehensive metrics collection system for Stellar Bridge Watch, providing Prometheus-compatible metrics for monitoring, alerting, and performance analysis.
+This document describes the implementation of the comprehensive metrics collection system for Stellar Anchor-trust-Bridge-Watch, providing Prometheus-compatible metrics for monitoring, alerting, and performance analysis.
 
 ## Implementation Summary
 

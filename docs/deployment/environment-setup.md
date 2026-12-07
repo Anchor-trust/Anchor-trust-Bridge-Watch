@@ -4,7 +4,7 @@ This guide covers environment variable configuration, secrets management, and co
 
 ## Environment Variables
 
-Bridge Watch uses environment variables for all runtime configuration. A `.env.example` file is provided in the repository root.
+Anchor-trust-Bridge-Watch uses environment variables for all runtime configuration. A `.env.example` file is provided in the repository root.
 
 ### Quick Setup
 
@@ -161,7 +161,7 @@ For Kubernetes deployments, store secrets using Kubernetes Secret resources:
 ```bash
 # Create secret from literal values
 kubectl create secret generic bridge-watch-secrets \
-  --namespace bridge-watch \
+  --namespace Anchor-trust-Bridge-Watch \
   --from-literal=postgres-host=prod-db.internal \
   --from-literal=postgres-password=$(openssl rand -base64 32) \
   --from-literal=redis-password=$(openssl rand -base64 32) \
@@ -174,7 +174,7 @@ apiVersion: v1
 kind: Secret
 metadata:
   name: bridge-watch-secrets
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
 type: Opaque
 data:
   postgres-password: <base64-encoded-password>

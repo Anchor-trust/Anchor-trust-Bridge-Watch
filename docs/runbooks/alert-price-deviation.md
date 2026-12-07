@@ -4,7 +4,7 @@
 This runbook guides the response to a "Price Deviation" alert, triggered when the price difference between multiple tracked oracles or exchanges exceeds the configured tolerance for an asset.
 
 ## Prerequisites
-- Access to the Bridge Watch Price Feeds dashboard.
+- Access to the Anchor-trust-Bridge-Watch Price Feeds dashboard.
 - Access to the Alert Playbook Viewer at `/alert-playbooks`.
 
 ## Procedure

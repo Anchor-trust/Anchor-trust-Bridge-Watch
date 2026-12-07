@@ -2,14 +2,14 @@
 
 ## Overview
 
-The Bridge Watch WebSocket server provides real-time updates for asset health, bridge status, transaction events, and alerts. This document specifies the protocol for connecting, authenticating, subscribing to channels, and handling messages.
+The Anchor-trust-Bridge-Watch WebSocket server provides real-time updates for asset health, bridge status, transaction events, and alerts. This document specifies the protocol for connecting, authenticating, subscribing to channels, and handling messages.
 
 ## Connection
 
 ### Endpoint
 
 ```
-wss://api.bridge-watch.example.com/ws
+wss://api.Anchor-trust-Bridge-Watch.example.com/ws
 ```
 
 For local development:
@@ -23,7 +23,7 @@ Standard WebSocket handshake per RFC 6455. Clients initiate connection upgrade:
 
 ```http
 GET /ws HTTP/1.1
-Host: api.bridge-watch.example.com
+Host: api.Anchor-trust-Bridge-Watch.example.com
 Upgrade: websocket
 Connection: Upgrade
 Sec-WebSocket-Key: dGhlIHNhbXBsZSBub25jZQ==
@@ -43,7 +43,7 @@ Sec-WebSocket-Accept: s3pPLMBiTxaQ9kYGzzhZRbK+xOo=
 Specify protocol version via query parameter:
 
 ```
-wss://api.bridge-watch.example.com/ws?version=1
+wss://api.Anchor-trust-Bridge-Watch.example.com/ws?version=1
 ```
 
 If omitted, defaults to latest stable version.
@@ -549,7 +549,7 @@ class BridgeWatchWebSocket {
   }
 
   connect() {
-    this.ws = new WebSocket('wss://api.bridge-watch.example.com/ws?version=1');
+    this.ws = new WebSocket('wss://api.Anchor-trust-Bridge-Watch.example.com/ws?version=1');
     
     this.ws.onopen = () => {
       this.authenticate();
@@ -650,9 +650,9 @@ ws://localhost:3001/ws
 ## Support
 
 For questions about the WebSocket protocol:
-- Documentation: https://docs.bridge-watch.example.com/websocket
-- GitHub Issues: https://github.com/StellaBridge/Bridge-Watch/issues
-- Support Email: websocket-support@bridge-watch.example.com
+- Documentation: https://docs.Anchor-trust-Bridge-Watch.example.com/websocket
+- GitHub Issues: https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/issues
+- Support Email: websocket-support@Anchor-trust-Bridge-Watch.example.com
 
 ## Version History
 

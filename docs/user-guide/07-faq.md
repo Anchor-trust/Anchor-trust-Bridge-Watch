@@ -2,11 +2,11 @@
 
 ## General Questions
 
-### What is Stellar Bridge Watch?
+### What is Stellar Anchor-trust-Bridge-Watch?
 
-Stellar Bridge Watch is an open-source monitoring platform for cross-chain asset bridges, DEX liquidity, and bridged asset health on the Stellar network. It provides real-time analytics, automated alerts, and transparent reporting.
+Stellar Anchor-trust-Bridge-Watch is an open-source monitoring platform for cross-chain asset bridges, DEX liquidity, and bridged asset health on the Stellar network. It provides real-time analytics, automated alerts, and transparent reporting.
 
-### Is Stellar Bridge Watch free to use?
+### Is Stellar Anchor-trust-Bridge-Watch free to use?
 
 Yes, completely free. It's an open-source project designed to serve the Stellar ecosystem.
 
@@ -179,7 +179,7 @@ See our [Contributing Guide](../../CONTRIBUTING.md) for details.
 
 ### I found a bug. What should I do?
 
-1. Check if it's already reported in [GitHub Issues](https://github.com/StellaBridge/Bridge-Watch/issues)
+1. Check if it's already reported in [GitHub Issues](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/issues)
 2. If not, create a new issue with:
    - Description of the bug
    - Steps to reproduce
@@ -200,7 +200,7 @@ Yes! Open a feature request on GitHub Issues. Include:
 
 1. Check this FAQ
 2. Review the [User Guide](./README.md)
-3. Search [GitHub Issues](https://github.com/StellaBridge/Bridge-Watch/issues)
+3. Search [GitHub Issues](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/issues)
 4. Join our community Discord
 5. Open a new GitHub issue
 
@@ -222,4 +222,4 @@ Please DO NOT open a public issue. Instead:
 
 ---
 
-Still have questions? [Open an issue on GitHub](https://github.com/StellaBridge/Bridge-Watch/issues) or join our Discord community.
+Still have questions? [Open an issue on GitHub](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/issues) or join our Discord community.

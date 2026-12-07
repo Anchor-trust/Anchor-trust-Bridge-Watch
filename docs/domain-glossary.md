@@ -4,7 +4,7 @@
 
 | Term | Definition |
 |------|-----------|
-| **Stellar Bridge Watch** | Open-source monitoring platform for cross-chain asset bridges, DEX liquidity, and bridged asset health on the Stellar network. |
+| **Stellar Anchor-trust-Bridge-Watch** | Open-source monitoring platform for cross-chain asset bridges, DEX liquidity, and bridged asset health on the Stellar network. |
 | **Bridge** | A protocol that enables asset transfers between Stellar and other blockchain networks (Ethereum, Solana, etc.). |
 | **Soroban** | Stellar's smart contract platform, built with Rust/WASM, used for bridge logic and state management. |
 | **Bridge Contract** | A Soroban smart contract that manages cross-chain asset transfers and bridge state. |
@@ -16,7 +16,7 @@
 | **Anomaly Detection Engine** | A service that analyzes metric streams to detect abnormal patterns in bridge operations. |
 | **Outbox** | A reliable event-dispatching pattern ensuring at-least-once delivery of domain events to downstream systems. |
 | **Event Federation** | A service that streams real-time events to connected clients and external subscribers. |
-| **Bridge Watch SDK** | TypeScript SDK (`@bridge-watch/contract-sdk`) for integrating Soroban contracts with the monitoring platform. |
+| **Anchor-trust-Bridge-Watch SDK** | TypeScript SDK (`@Anchor-trust-Bridge-Watch/contract-sdk`) for integrating Soroban contracts with the monitoring platform. |
 | **KPI Drilldown** | The ability to click on a dashboard metric and navigate to its detailed breakdown view. |
 | **Checkpoint** | A snapshot of bridge state at a given block height, used for reconciliation and audit. |
 | **Reconciliation** | The process of comparing bridge state across chains to detect discrepancies. |
@@ -36,7 +36,7 @@
 | **Incident** | A tracked event representing service degradation or failure requiring investigation. |
 | **Webhook** | An HTTP callback configured by users to receive alert notifications. |
 | **Watchlist** | A user-defined list of assets for focused monitoring and alerting. |
-| **API Key** | An authentication credential for programmatic access to the Bridge Watch API. |
+| **API Key** | An authentication credential for programmatic access to the Anchor-trust-Bridge-Watch API. |
 | **Dashboard** | A Grafana dashboard displaying system metrics, health scores, and alert volumes. |
 | **Service Account** | An automated account used for internal system-to-system communication. |
 

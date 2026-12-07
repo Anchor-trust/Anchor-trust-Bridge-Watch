@@ -190,11 +190,11 @@ cargo audit
 echo $GITHUB_TOKEN | docker login ghcr.io -u USERNAME --password-stdin
 
 # Pull latest
-docker pull ghcr.io/stellabridge/bridge-watch/backend:latest
-docker pull ghcr.io/stellabridge/bridge-watch/frontend:latest
+docker pull ghcr.io/Anchor-trust/Anchor-trust-Bridge-Watch/backend:latest
+docker pull ghcr.io/Anchor-trust/Anchor-trust-Bridge-Watch/frontend:latest
 
 # Pull specific version
-docker pull ghcr.io/stellabridge/bridge-watch/backend:v1.0.0
+docker pull ghcr.io/Anchor-trust/Anchor-trust-Bridge-Watch/backend:v1.0.0
 ```
 
 ### Build Locally

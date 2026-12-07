@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Circuit Health API provides comprehensive health information for alerting and protection circuits used by the Bridge-Watch platform. This API enables real-time monitoring of circuit breaker states, recent transitions, manual overrides, and cache performance.
+The Circuit Health API provides comprehensive health information for alerting and protection circuits used by the Anchor-trust-Bridge-Watch platform. This API enables real-time monitoring of circuit breaker states, recent transitions, manual overrides, and cache performance.
 
 ## Features
 

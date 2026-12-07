@@ -1,6 +1,6 @@
 # Health Check Endpoints Documentation
 
-This document describes the comprehensive health check endpoints implemented for Stellar Bridge Watch, designed for monitoring, alerting, and Kubernetes orchestration.
+This document describes the comprehensive health check endpoints implemented for Stellar Anchor-trust-Bridge-Watch, designed for monitoring, alerting, and Kubernetes orchestration.
 
 ## Overview
 
@@ -312,7 +312,7 @@ Add to your `prometheus.yml`:
 
 ```yaml
 scrape_configs:
-  - job_name: 'bridge-watch'
+  - job_name: 'Anchor-trust-Bridge-Watch'
     static_configs:
       - targets: ['localhost:3001']
     metrics_path: '/health/metrics'
@@ -333,7 +333,7 @@ Example Prometheus alerting rules:
 
 ```yaml
 groups:
-  - name: bridge-watch
+  - name: Anchor-trust-Bridge-Watch
     rules:
       - alert: BridgeWatchUnhealthy
         expr: bridge_watch_health_status{component="overall"} == 0
@@ -341,7 +341,7 @@ groups:
         labels:
           severity: critical
         annotations:
-          summary: "Stellar Bridge Watch is unhealthy"
+          summary: "Stellar Anchor-trust-Bridge-Watch is unhealthy"
           
       - alert: BridgeWatchDegraded
         expr: bridge_watch_health_status{component="overall"} == 0.5
@@ -349,7 +349,7 @@ groups:
         labels:
           severity: warning
         annotations:
-          summary: "Stellar Bridge Watch is degraded"
+          summary: "Stellar Anchor-trust-Bridge-Watch is degraded"
           
       - alert: DatabaseDown
         expr: bridge_watch_health_status{component="database"} == 0
@@ -376,20 +376,20 @@ groups:
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: bridge-watch
+  name: Anchor-trust-Bridge-Watch
 spec:
   replicas: 3
   selector:
     matchLabels:
-      app: bridge-watch
+      app: Anchor-trust-Bridge-Watch
   template:
     metadata:
       labels:
-        app: bridge-watch
+        app: Anchor-trust-Bridge-Watch
     spec:
       containers:
-      - name: bridge-watch
-        image: bridge-watch:latest
+      - name: Anchor-trust-Bridge-Watch
+        image: Anchor-trust-Bridge-Watch:latest
         ports:
         - containerPort: 3001
         livenessProbe:
@@ -421,11 +421,11 @@ spec:
 apiVersion: monitoring.coreos.com/v1
 kind: ServiceMonitor
 metadata:
-  name: bridge-watch
+  name: Anchor-trust-Bridge-Watch
 spec:
   selector:
     matchLabels:
-      app: bridge-watch
+      app: Anchor-trust-Bridge-Watch
   endpoints:
   - port: http
     path: /health/metrics

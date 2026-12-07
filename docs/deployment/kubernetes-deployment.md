@@ -1,6 +1,6 @@
 # Kubernetes Deployment Guide
 
-This guide covers deploying Stellar Bridge Watch to a Kubernetes cluster with production-grade configuration.
+This guide covers deploying Stellar Anchor-trust-Bridge-Watch to a Kubernetes cluster with production-grade configuration.
 
 ## Prerequisites
 
@@ -16,9 +16,9 @@ This guide covers deploying Stellar Bridge Watch to a Kubernetes cluster with pr
 apiVersion: v1
 kind: Namespace
 metadata:
-  name: bridge-watch
+  name: Anchor-trust-Bridge-Watch
   labels:
-    app: bridge-watch
+    app: Anchor-trust-Bridge-Watch
     environment: production
 ```
 
@@ -33,8 +33,8 @@ kubectl apply -f k8s/namespace.yaml
 ```bash
 # Create secrets from command line
 kubectl create secret generic bridge-watch-secrets \
-  --namespace bridge-watch \
-  --from-literal=postgres-host=bridge-watch-postgres.bridge-watch.svc.cluster.local \
+  --namespace Anchor-trust-Bridge-Watch \
+  --from-literal=postgres-host=bridge-watch-postgres.Anchor-trust-Bridge-Watch.svc.cluster.local \
   --from-literal=postgres-password=$(openssl rand -base64 32) \
   --from-literal=redis-password=$(openssl rand -base64 32) \
   --from-literal=circle-api-key=<your-circle-api-key>
@@ -46,7 +46,7 @@ apiVersion: v1
 kind: Secret
 metadata:
   name: bridge-watch-secrets
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
 type: Opaque
 data:
   postgres-host: <base64-encoded>
@@ -63,7 +63,7 @@ apiVersion: v1
 kind: ConfigMap
 metadata:
   name: bridge-watch-config
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
 data:
   NODE_ENV: "production"
   PORT: "3001"
@@ -71,7 +71,7 @@ data:
   POSTGRES_PORT: "5432"
   POSTGRES_DB: "bridge_watch"
   POSTGRES_USER: "bridge_watch"
-  REDIS_HOST: "bridge-watch-redis.bridge-watch.svc.cluster.local"
+  REDIS_HOST: "bridge-watch-redis.Anchor-trust-Bridge-Watch.svc.cluster.local"
   REDIS_PORT: "6379"
   RATE_LIMIT_MAX: "200"
   HEALTH_CHECK_TIMEOUT_MS: "5000"
@@ -91,20 +91,20 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: bridge-watch-backend
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
   labels:
-    app: bridge-watch
+    app: Anchor-trust-Bridge-Watch
     component: backend
 spec:
   replicas: 3
   selector:
     matchLabels:
-      app: bridge-watch
+      app: Anchor-trust-Bridge-Watch
       component: backend
   template:
     metadata:
       labels:
-        app: bridge-watch
+        app: Anchor-trust-Bridge-Watch
         component: backend
     spec:
       containers:
@@ -174,10 +174,10 @@ apiVersion: v1
 kind: Service
 metadata:
   name: bridge-watch-backend
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
 spec:
   selector:
-    app: bridge-watch
+    app: Anchor-trust-Bridge-Watch
     component: backend
   ports:
   - name: http
@@ -197,20 +197,20 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: bridge-watch-frontend
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
   labels:
-    app: bridge-watch
+    app: Anchor-trust-Bridge-Watch
     component: frontend
 spec:
   replicas: 2
   selector:
     matchLabels:
-      app: bridge-watch
+      app: Anchor-trust-Bridge-Watch
       component: frontend
   template:
     metadata:
       labels:
-        app: bridge-watch
+        app: Anchor-trust-Bridge-Watch
         component: frontend
     spec:
       containers:
@@ -246,10 +246,10 @@ apiVersion: v1
 kind: Service
 metadata:
   name: bridge-watch-frontend
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
 spec:
   selector:
-    app: bridge-watch
+    app: Anchor-trust-Bridge-Watch
     component: frontend
   ports:
   - name: http
@@ -268,18 +268,18 @@ apiVersion: apps/v1
 kind: StatefulSet
 metadata:
   name: bridge-watch-postgres
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
 spec:
   serviceName: bridge-watch-postgres
   replicas: 1
   selector:
     matchLabels:
-      app: bridge-watch
+      app: Anchor-trust-Bridge-Watch
       component: postgres
   template:
     metadata:
       labels:
-        app: bridge-watch
+        app: Anchor-trust-Bridge-Watch
         component: postgres
     spec:
       containers:
@@ -328,10 +328,10 @@ apiVersion: v1
 kind: Service
 metadata:
   name: bridge-watch-postgres
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
 spec:
   selector:
-    app: bridge-watch
+    app: Anchor-trust-Bridge-Watch
     component: postgres
   ports:
   - port: 5432
@@ -347,17 +347,17 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: bridge-watch-redis
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: bridge-watch
+      app: Anchor-trust-Bridge-Watch
       component: redis
   template:
     metadata:
       labels:
-        app: bridge-watch
+        app: Anchor-trust-Bridge-Watch
         component: redis
     spec:
       containers:
@@ -391,10 +391,10 @@ apiVersion: v1
 kind: Service
 metadata:
   name: bridge-watch-redis
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
 spec:
   selector:
-    app: bridge-watch
+    app: Anchor-trust-Bridge-Watch
     component: redis
   ports:
   - port: 6379
@@ -410,7 +410,7 @@ apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
   name: bridge-watch-ingress
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
   annotations:
     nginx.ingress.kubernetes.io/rewrite-target: /
     nginx.ingress.kubernetes.io/websocket-services: "bridge-watch-backend"
@@ -462,7 +462,7 @@ apiVersion: autoscaling/v2
 kind: HorizontalPodAutoscaler
 metadata:
   name: bridge-watch-backend-hpa
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
 spec:
   scaleTargetRef:
     apiVersion: apps/v1
@@ -493,12 +493,12 @@ apiVersion: policy/v1
 kind: PodDisruptionBudget
 metadata:
   name: bridge-watch-pdb
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
 spec:
   minAvailable: 2
   selector:
     matchLabels:
-      app: bridge-watch
+      app: Anchor-trust-Bridge-Watch
       component: backend
 ```
 
@@ -510,11 +510,11 @@ apiVersion: networking.k8s.io/v1
 kind: NetworkPolicy
 metadata:
   name: bridge-watch-backend-policy
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
 spec:
   podSelector:
     matchLabels:
-      app: bridge-watch
+      app: Anchor-trust-Bridge-Watch
       component: backend
   policyTypes:
   - Ingress
@@ -523,7 +523,7 @@ spec:
   - from:
     - podSelector:
         matchLabels:
-          app: bridge-watch
+          app: Anchor-trust-Bridge-Watch
           component: frontend
     - namespaceSelector:
         matchLabels:
@@ -563,13 +563,13 @@ apiVersion: monitoring.coreos.com/v1
 kind: ServiceMonitor
 metadata:
   name: bridge-watch-monitor
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
   labels:
-    app: bridge-watch
+    app: Anchor-trust-Bridge-Watch
 spec:
   selector:
     matchLabels:
-      app: bridge-watch
+      app: Anchor-trust-Bridge-Watch
       component: backend
   endpoints:
   - port: http
@@ -610,15 +610,15 @@ kubectl apply -f k8s/postgres-deployment.yaml
 kubectl apply -f k8s/redis-deployment.yaml
 
 # Wait for data stores to be ready
-kubectl wait --for=condition=ready pod -l component=postgres -n bridge-watch --timeout=120s
-kubectl wait --for=condition=ready pod -l component=redis -n bridge-watch --timeout=60s
+kubectl wait --for=condition=ready pod -l component=postgres -n Anchor-trust-Bridge-Watch --timeout=120s
+kubectl wait --for=condition=ready pod -l component=redis -n Anchor-trust-Bridge-Watch --timeout=60s
 
 # Deploy application
 kubectl apply -f k8s/backend-deployment.yaml
 kubectl apply -f k8s/frontend-deployment.yaml
 
 # Run migrations (one-time)
-kubectl exec -it deploy/bridge-watch-backend -n bridge-watch -- npm run migrate
+kubectl exec -it deploy/bridge-watch-backend -n Anchor-trust-Bridge-Watch -- npm run migrate
 
 # Apply ingress and policies
 kubectl apply -f k8s/ingress.yaml
@@ -631,20 +631,20 @@ kubectl apply -f k8s/network-policy.yaml
 
 ```bash
 # Check pod status
-kubectl get pods -n bridge-watch
+kubectl get pods -n Anchor-trust-Bridge-Watch
 
 # Check services
-kubectl get svc -n bridge-watch
+kubectl get svc -n Anchor-trust-Bridge-Watch
 
 # Check ingress
-kubectl get ingress -n bridge-watch
+kubectl get ingress -n Anchor-trust-Bridge-Watch
 
 # Test health endpoint
-kubectl exec -it deploy/bridge-watch-backend -n bridge-watch -- \
+kubectl exec -it deploy/bridge-watch-backend -n Anchor-trust-Bridge-Watch -- \
   wget -qO- http://localhost:3001/health/detailed
 
 # View logs
-kubectl logs -l component=backend -n bridge-watch --tail=50
+kubectl logs -l component=backend -n Anchor-trust-Bridge-Watch --tail=50
 ```
 
 ## Rolling Updates
@@ -653,11 +653,11 @@ kubectl logs -l component=backend -n bridge-watch --tail=50
 # Update backend image
 kubectl set image deployment/bridge-watch-backend \
   backend=<registry>/bridge-watch-backend:v1.1.0 \
-  -n bridge-watch
+  -n Anchor-trust-Bridge-Watch
 
 # Monitor rollout
-kubectl rollout status deployment/bridge-watch-backend -n bridge-watch
+kubectl rollout status deployment/bridge-watch-backend -n Anchor-trust-Bridge-Watch
 
 # Rollback if needed
-kubectl rollout undo deployment/bridge-watch-backend -n bridge-watch
+kubectl rollout undo deployment/bridge-watch-backend -n Anchor-trust-Bridge-Watch
 ```

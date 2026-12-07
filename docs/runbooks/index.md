@@ -1,6 +1,6 @@
-# Bridge Watch Runbook Index
+# Anchor-trust-Bridge-Watch Runbook Index
 
-This index is the single entry point for all operational runbooks covering the Bridge Watch platform — a cross-chain asset health monitoring system built on Stellar and Soroban. Runbooks document repeatable procedures so that any on-call engineer can execute critical tasks safely, consistently, and without relying on tribal knowledge.
+This index is the single entry point for all operational runbooks covering the Anchor-trust-Bridge-Watch platform — a cross-chain asset health monitoring system built on Stellar and Soroban. Runbooks document repeatable procedures so that any on-call engineer can execute critical tasks safely, consistently, and without relying on tribal knowledge.
 
 Runbooks are organized by operational category. Each entry includes a short description and a direct link to the procedure. Keep this index updated whenever a new runbook is added or retired.
 
@@ -174,5 +174,5 @@ When no runbook covers the current situation, follow this path in order:
 5. **Reach out to external parties** if the situation involves a third-party dependency (Circle API, Stellar network, Horizon, Soroban RPC):
    - Stellar Development Foundation status: https://status.stellar.org
    - Circle API status: https://status.circle.com
-   - Bridge Watch security contact: security@stellarbridgewatch.io
+   - Anchor-trust-Bridge-Watch security contact: security@stellarbridgewatch.io
 6. **Document the gap** — after the incident is resolved, open a GitHub issue to create the missing runbook so the gap is not repeated.

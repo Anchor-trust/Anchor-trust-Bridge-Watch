@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Stellar Bridge Watch frontend dashboard",
+  "description": "Stellar Anchor-trust-Bridge-Watch frontend dashboard",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",

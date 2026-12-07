@@ -152,7 +152,7 @@ backend/src/api/routes/index.ts (registered new routes)
 
 ### To Create Pull Request
 
-1. Visit: https://github.com/Amas-01/Bridge-Watch/pull/new/feature/backend-alert-ownership
+1. Visit: https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/pull/new/feature/backend-alert-ownership
 2. Set base branch to `main`
 3. Copy content from `PR_DESCRIPTION_465.md` as PR description
 4. Add labels: `enhancement`, `backend`, `database`

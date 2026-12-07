@@ -32,7 +32,7 @@ variable "redis_cluster_size" {
 resource "aws_security_group" "redis" {
   name        = "bridge-watch-${var.environment}-redis-sg"
   vpc_id      = var.vpc_id
-  description = "Security group for Bridge Watch Redis cluster"
+  description = "Security group for Anchor-trust-Bridge-Watch Redis cluster"
 
   ingress {
     from_port   = 6379
@@ -66,7 +66,7 @@ resource "aws_elasticache_subnet_group" "main" {
 # Redis Replication Group
 resource "aws_elasticache_replication_group" "main" {
   replication_group_id          = "bridge-watch-${var.environment}-redis"
-  replication_group_description = "Bridge-Watch Redis cluster for caching and BullMQ jobs"
+  replication_group_description = "Anchor-trust-Bridge-Watch Redis cluster for caching and BullMQ jobs"
   node_type                     = var.redis_node_type
   num_cache_clusters            = var.redis_cluster_size
   engine                        = "redis"

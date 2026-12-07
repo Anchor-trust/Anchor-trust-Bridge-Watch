@@ -2,9 +2,9 @@ apiVersion: v1
 kind: Service
 metadata:
   name: bridge-watch-frontend
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
   labels:
-    app.kubernetes.io/name: bridge-watch
+    app.kubernetes.io/name: Anchor-trust-Bridge-Watch
     app.kubernetes.io/component: frontend
 spec:
   selector:

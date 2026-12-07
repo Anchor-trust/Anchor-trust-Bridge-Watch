@@ -1,5 +1,5 @@
 # =============================================================================
-# Bridge Watch — Makefile
+# Anchor-trust-Bridge-Watch — Makefile
 # Common development and operations tasks.
 # =============================================================================
 
@@ -176,7 +176,7 @@ prune:
 ## Show this help message
 help:
 	@echo ""
-	@echo "Bridge Watch — available make targets:"
+	@echo "Anchor-trust-Bridge-Watch — available make targets:"
 	@echo ""
 	@grep -E '^## ' Makefile | sed 's/## /  /' | \
 	  awk 'BEGIN{prev=""} /^  [a-z]/{print prev; prev=""} {prev=$$0} END{print prev}'

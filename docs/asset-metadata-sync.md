@@ -1,6 +1,6 @@
 # Asset Metadata Sync
 
-This document defines the sync rules for asset metadata in Bridge-Watch.
+This document defines the sync rules for asset metadata in Anchor-trust-Bridge-Watch.
 
 ## Overview
 

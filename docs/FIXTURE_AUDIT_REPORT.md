@@ -1,10 +1,10 @@
 # Fixture Audit Report
 
-**Repository:** StellaBridge/Bridge-Watch  
+**Repository:** Anchor-trust/Anchor-trust-Bridge-Watch  
 **Last reviewed:** 2026-06-23  
 **Related issue:** #545
 
-This document inventories reusable test fixtures and sample data sets across the Bridge-Watch monorepo. It covers static JSON payloads, programmatic factories, global mocks, database seeds, and contract snapshots — along with how they are consumed, who maintains them, and how CI keeps them aligned with the live API.
+This document inventories reusable test fixtures and sample data sets across the Anchor-trust-Bridge-Watch monorepo. It covers static JSON payloads, programmatic factories, global mocks, database seeds, and contract snapshots — along with how they are consumed, who maintains them, and how CI keeps them aligned with the live API.
 
 ---
 
@@ -23,7 +23,7 @@ This document inventories reusable test fixtures and sample data sets across the
 
 ## Executive Summary
 
-Bridge-Watch uses **Vitest** (backend and frontend), **Playwright** (E2E), and **Cargo test** (Soroban contracts). There is no pytest or `conftest.py`; shared test data lives in layered fixtures:
+Anchor-trust-Bridge-Watch uses **Vitest** (backend and frontend), **Playwright** (E2E), and **Cargo test** (Soroban contracts). There is no pytest or `conftest.py`; shared test data lives in layered fixtures:
 
 | Layer | Primary location | Validation |
 | --- | --- | --- |

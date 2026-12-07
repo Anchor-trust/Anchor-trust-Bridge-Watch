@@ -1,10 +1,10 @@
 # Pagination Guide
 
-How list endpoints paginate in the Bridge Watch REST API (`/api/v1/`).
+How list endpoints paginate in the Anchor-trust-Bridge-Watch REST API (`/api/v1/`).
 
 ## Overview
 
-Bridge Watch uses **three pagination models**. Always read the endpoint you integrate with — parameter names and response shapes are not fully standardized yet.
+Anchor-trust-Bridge-Watch uses **three pagination models**. Always read the endpoint you integrate with — parameter names and response shapes are not fully standardized yet.
 
 | Model | When to use | Query/body params | Typical response fields |
 |-------|-------------|-------------------|-------------------------|

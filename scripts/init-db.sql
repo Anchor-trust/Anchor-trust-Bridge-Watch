@@ -1,5 +1,5 @@
 -- =============================================================================
--- Bridge Watch — PostgreSQL initialisation
+-- Anchor-trust-Bridge-Watch — PostgreSQL initialisation
 -- Runs once when the postgres container is first created.
 -- Migrations (via Knex) handle the actual schema; this script only enables
 -- extensions that must exist before migrations run.

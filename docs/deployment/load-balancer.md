@@ -1,10 +1,10 @@
 # Load Balancer Configuration
 
-This guide covers load balancer and reverse proxy configuration for Stellar Bridge Watch.
+This guide covers load balancer and reverse proxy configuration for Stellar Anchor-trust-Bridge-Watch.
 
 ## Overview
 
-Bridge Watch uses Nginx as the default reverse proxy in production. The frontend container includes a pre-configured Nginx instance that handles:
+Anchor-trust-Bridge-Watch uses Nginx as the default reverse proxy in production. The frontend container includes a pre-configured Nginx instance that handles:
 
 - Static asset serving with cache headers
 - API request proxying to the backend
@@ -55,7 +55,7 @@ For cloud deployments, use the provider's managed load balancer:
 
 ### Configuration Requirements
 
-Any load balancer in front of Bridge Watch must support:
+Any load balancer in front of Anchor-trust-Bridge-Watch must support:
 
 1. **WebSocket connections** — The `/api/v1/ws` path requires HTTP upgrade to WebSocket
 2. **Health checks** — Use `GET /health/ready` on port 3001 for backend health
@@ -174,7 +174,7 @@ server {
 
 ## Health Check Endpoints
 
-Bridge Watch provides dedicated health check endpoints optimized for load balancer probes:
+Anchor-trust-Bridge-Watch provides dedicated health check endpoints optimized for load balancer probes:
 
 | Endpoint | Purpose | Use For |
 |----------|---------|---------|

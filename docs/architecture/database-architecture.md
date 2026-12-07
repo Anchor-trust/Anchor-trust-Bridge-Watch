@@ -1,10 +1,10 @@
 # Database Architecture
 
-Schema design, data model, and TimescaleDB strategy for Stellar Bridge Watch.
+Schema design, data model, and TimescaleDB strategy for Stellar Anchor-trust-Bridge-Watch.
 
 ## Overview
 
-Bridge Watch uses **PostgreSQL 15+** with the **TimescaleDB** extension. The schema separates data into two categories:
+Anchor-trust-Bridge-Watch uses **PostgreSQL 15+** with the **TimescaleDB** extension. The schema separates data into two categories:
 
 - **Regular tables** — Configuration, metadata, and state (standard PostgreSQL)
 - **Hypertables** — Time-series data with automatic partitioning and retention (TimescaleDB)

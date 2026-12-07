@@ -2,7 +2,7 @@
 
 ## ✅ Implementation Complete
 
-This document summarizes the complete implementation of the Transactional Outbox Pattern for Bridge-Watch, addressing all requirements from Issue #376.
+This document summarizes the complete implementation of the Transactional Outbox Pattern for Anchor-trust-Bridge-Watch, addressing all requirements from Issue #376.
 
 ## 📋 Requirements Checklist
 
@@ -359,7 +359,7 @@ await db.transaction(async (tx) => {
 
 ## 🏁 Conclusion
 
-The Transactional Outbox Pattern has been successfully implemented in Bridge-Watch with:
+The Transactional Outbox Pattern has been successfully implemented in Anchor-trust-Bridge-Watch with:
 
 - **100% coverage** of existing event producers
 - **ACID compliance** for all event publishing

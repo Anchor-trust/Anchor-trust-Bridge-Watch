@@ -1,5 +1,5 @@
 # =============================================================================
-# Bridge Watch — Backend Dockerfile
+# Anchor-trust-Bridge-Watch — Backend Dockerfile
 # =============================================================================
 # Stages:
 #   base        shared dependencies

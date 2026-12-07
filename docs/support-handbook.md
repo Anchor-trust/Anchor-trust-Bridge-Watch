@@ -1,6 +1,6 @@
 # Support Handbook
 
-This handbook is a quick-reference guide for support and operations staff handling Bridge Watch incidents, degraded behavior, and user-facing API issues.
+This handbook is a quick-reference guide for support and operations staff handling Anchor-trust-Bridge-Watch incidents, degraded behavior, and user-facing API issues.
 
 ## Audience and Scope
 

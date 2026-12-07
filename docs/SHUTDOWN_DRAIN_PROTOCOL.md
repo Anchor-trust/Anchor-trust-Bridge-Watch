@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Graceful Shutdown Drain Protocol guarantees safe node teardown and maintenance transition across Bridge Watch instances. When a node receives an OS signal (`SIGTERM`, `SIGINT`) or an administrative trigger, the drain protocol halts incoming mutating API calls, gracefully drains WebSocket frames, pauses background workers (BullMQ queues, Horizon streams, webhook dispatchers), and waits for in-flight tasks to complete before exiting.
+The Graceful Shutdown Drain Protocol guarantees safe node teardown and maintenance transition across Anchor-trust-Bridge-Watch instances. When a node receives an OS signal (`SIGTERM`, `SIGINT`) or an administrative trigger, the drain protocol halts incoming mutating API calls, gracefully drains WebSocket frames, pauses background workers (BullMQ queues, Horizon streams, webhook dispatchers), and waits for in-flight tasks to complete before exiting.
 
 ---
 

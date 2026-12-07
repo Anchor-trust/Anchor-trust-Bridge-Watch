@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Database Connection Pool Dashboard provides real-time monitoring and operational control of database connection pool metrics for Bridge Watch. It exposes connection pool telemetry through intuitive dashboards and APIs, enables operators to take corrective actions, and maintains comprehensive audit trails of all pool management activities.
+The Database Connection Pool Dashboard provides real-time monitoring and operational control of database connection pool metrics for Anchor-trust-Bridge-Watch. It exposes connection pool telemetry through intuitive dashboards and APIs, enables operators to take corrective actions, and maintains comprehensive audit trails of all pool management activities.
 
 ## Features
 

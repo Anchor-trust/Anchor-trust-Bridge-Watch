@@ -2,8 +2,8 @@
   "dashboard": {
     "id": null,
     "uid": "bridgewatch-system-overview",
-    "title": "Bridge Watch - System Overview (Template)",
-    "tags": ["bridge-watch", "template", "overview"],
+    "title": "Anchor-trust-Bridge-Watch - System Overview (Template)",
+    "tags": ["Anchor-trust-Bridge-Watch", "template", "overview"],
     "timezone": "browser",
     "schemaVersion": 39,
     "version": 1,

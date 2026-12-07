@@ -4,7 +4,7 @@ Add trusted source registry for contract submissions and score updates.
 
 This implementation provides an additional security layer for controlling
 which external addresses are authorized to submit contract data (health
-scores, price updates, etc.) to the Bridge Watch contract.
+scores, price updates, etc.) to the Anchor-trust-Bridge-Watch contract.
 
 Features:
 - Register/revoke trusted sources (admin-only operations)

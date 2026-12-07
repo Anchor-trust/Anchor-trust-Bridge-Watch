@@ -1,10 +1,10 @@
 # Backup Procedures
 
-This guide covers backup and disaster recovery procedures for Stellar Bridge Watch.
+This guide covers backup and disaster recovery procedures for Stellar Anchor-trust-Bridge-Watch.
 
 ## Backup Strategy
 
-Bridge Watch requires backups for two primary data stores:
+Anchor-trust-Bridge-Watch requires backups for two primary data stores:
 
 | Store | Data Type | Backup Priority | Method |
 |-------|-----------|-----------------|--------|
@@ -27,7 +27,7 @@ docker compose exec postgres pg_dump \
   > backups/bridge_watch_$(date +%Y%m%d_%H%M%S).dump
 
 # Kubernetes environment
-kubectl exec -it statefulset/bridge-watch-postgres -n bridge-watch -- \
+kubectl exec -it statefulset/bridge-watch-postgres -n Anchor-trust-Bridge-Watch -- \
   pg_dump -U bridge_watch -d bridge_watch --format=custom --compress=9 \
   > backups/bridge_watch_$(date +%Y%m%d_%H%M%S).dump
 ```
@@ -74,7 +74,7 @@ echo "Cleaned backups older than ${RETENTION_DAYS} days"
 
 ```bash
 # Run daily at 2:00 AM
-0 2 * * * cd /opt/bridge-watch && bash scripts/backup-db.sh >> /var/log/bridge-watch-backup.log 2>&1
+0 2 * * * cd /Anchor-trust/Anchor-trust-Bridge-Watch && bash scripts/backup-db.sh >> /var/log/bridge-watch-backup.log 2>&1
 ```
 
 ### Restore from Backup

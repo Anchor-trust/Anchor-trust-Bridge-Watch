@@ -6,7 +6,7 @@ Accepted
 
 ## Context
 
-Bridge Watch monitors cross-chain bridge operations and needs on-chain components for trustless verification: a circuit breaker contract that can pause bridge operations during anomalies, fee distribution logic, insurance pool management, and time-locked escrow for pending transfers. The platform primarily monitors bridges on the Stellar network.
+Anchor-trust-Bridge-Watch monitors cross-chain bridge operations and needs on-chain components for trustless verification: a circuit breaker contract that can pause bridge operations during anomalies, fee distribution logic, insurance pool management, and time-locked escrow for pending transfers. The platform primarily monitors bridges on the Stellar network.
 
 Options considered:
 1. **Solidity (EVM)** — Deploy on Ethereum or EVM-compatible chains
@@ -21,7 +21,7 @@ Use **Soroban** (Stellar's smart contract platform) with **Rust** for all on-cha
 
 ### Positive
 
-- **Native Stellar integration:** Soroban runs natively on Stellar, the primary blockchain monitored by Bridge Watch. No bridging or cross-chain calls needed.
+- **Native Stellar integration:** Soroban runs natively on Stellar, the primary blockchain monitored by Anchor-trust-Bridge-Watch. No bridging or cross-chain calls needed.
 - **Rust safety:** Memory safety, no null pointer exceptions, strong type system, and pattern matching reduce smart contract bugs.
 - **Predictable fees:** Stellar's fee model is more predictable and lower cost than Ethereum gas fees.
 - **WASM execution:** Contracts compile to WebAssembly (wasm32-unknown-unknown), benefiting from the WASM ecosystem and tooling.

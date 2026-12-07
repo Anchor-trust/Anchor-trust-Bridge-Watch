@@ -2,8 +2,8 @@
   "dashboard": {
     "id": null,
     "uid": "bridgewatch-postgres-performance",
-    "title": "Bridge Watch - PostgreSQL Connection Pool & Locks",
-    "tags": ["bridge-watch", "postgresql", "database", "performance"],
+    "title": "Anchor-trust-Bridge-Watch - PostgreSQL Connection Pool & Locks",
+    "tags": ["Anchor-trust-Bridge-Watch", "postgresql", "database", "performance"],
     "timezone": "browser",
     "schemaVersion": 39,
     "version": 1,

@@ -1,5 +1,5 @@
 # Module: Kubernetes/EKS
-# Purpose: Provision a managed EKS cluster to run Bridge Watch application components.
+# Purpose: Provision a managed EKS cluster to run Anchor-trust-Bridge-Watch application components.
 
 variable "vpc_id" {
   description = "The ID of the VPC for EKS"

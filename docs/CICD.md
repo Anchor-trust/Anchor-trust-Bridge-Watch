@@ -1,6 +1,6 @@
-# Bridge-Watch CI/CD Pipeline
+# Anchor-trust-Bridge-Watch CI/CD Pipeline
 
-This document describes the CI/CD pipeline for the Bridge-Watch project, implemented using GitHub Actions.
+This document describes the CI/CD pipeline for the Anchor-trust-Bridge-Watch project, implemented using GitHub Actions.
 
 ## Workflows
 

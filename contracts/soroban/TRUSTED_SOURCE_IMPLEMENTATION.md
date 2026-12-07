@@ -2,7 +2,7 @@
 
 ## Overview
 
-This document describes the implementation of the Trusted Source Registry feature for the Bridge Watch Soroban contract. This feature provides an additional layer of access control for contract submissions by maintaining a registry of trusted external sources.
+This document describes the implementation of the Trusted Source Registry feature for the Anchor-trust-Bridge-Watch Soroban contract. This feature provides an additional layer of access control for contract submissions by maintaining a registry of trusted external sources.
 
 ## Implementation Summary
 

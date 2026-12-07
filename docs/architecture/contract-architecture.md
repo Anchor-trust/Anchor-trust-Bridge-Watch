@@ -1,19 +1,19 @@
 # Contract Architecture
 
-Design and structure of the Stellar Bridge Watch smart contracts deployed on Soroban.
+Design and structure of the Stellar Anchor-trust-Bridge-Watch smart contracts deployed on Soroban.
 
 ## Overview
 
-Bridge Watch includes two Soroban smart contract packages:
+Anchor-trust-Bridge-Watch includes two Soroban smart contract packages:
 
 | Contract | Crate | Purpose |
 |----------|-------|---------|
-| **Bridge Watch Core** | `contracts/soroban/` | Asset registry, health scoring, alerts, circuit breaker |
+| **Anchor-trust-Bridge-Watch Core** | `contracts/soroban/` | Asset registry, health scoring, alerts, circuit breaker |
 | **Transfer State Machine** | `contracts/transfer_state_machine/` | Bridge transfer lifecycle management |
 
 Both contracts are written in **Rust** and target `wasm32-unknown-unknown` for deployment on Stellar's Soroban platform.
 
-## Bridge Watch Core Contract
+## Anchor-trust-Bridge-Watch Core Contract
 
 ### Module Structure
 

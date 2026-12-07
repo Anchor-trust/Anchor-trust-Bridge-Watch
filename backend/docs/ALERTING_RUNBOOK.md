@@ -1,8 +1,8 @@
-# Bridge Watch Alerting Runbook
+# Anchor-trust-Bridge-Watch Alerting Runbook
 
 ## Overview
 
-This runbook provides operational guidance for responding to Bridge Watch alerts and outages. It maps alert types to specific response procedures, escalation paths, and recovery steps.
+This runbook provides operational guidance for responding to Anchor-trust-Bridge-Watch alerts and outages. It maps alert types to specific response procedures, escalation paths, and recovery steps.
 
 ## Table of Contents
 
@@ -58,10 +58,10 @@ This runbook provides operational guidance for responding to Bridge Watch alerts
 1. **Verify the Alert**
    ```bash
    # Check current supply data
-   curl -X GET https://api.bridge-watch.io/api/v1/assets/{assetCode}/supply
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/assets/{assetCode}/supply
    
    # Compare with source chain
-   curl -X GET https://api.bridge-watch.io/api/v1/supply-chain/{assetCode}/verification
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/supply-chain/{assetCode}/verification
    ```
 
 2. **Assess Severity**
@@ -72,7 +72,7 @@ This runbook provides operational guidance for responding to Bridge Watch alerts
 3. **Check Recent Transactions**
    ```bash
    # Review recent bridge transactions
-   curl -X GET https://api.bridge-watch.io/api/v1/transactions?assetCode={assetCode}&limit=50
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/transactions?assetCode={assetCode}&limit=50
    ```
 
 4. **Verify Data Sources**
@@ -90,13 +90,13 @@ This runbook provides operational guidance for responding to Bridge Watch alerts
 2. **Analyze Supply Chain**
    ```bash
    # Get detailed supply chain breakdown
-   curl -X GET https://api.bridge-watch.io/api/v1/supply-chain/{assetCode}/breakdown
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/supply-chain/{assetCode}/breakdown
    ```
 
 3. **Review Audit Logs**
    ```bash
    # Check for suspicious activity
-   curl -X GET https://api.bridge-watch.io/api/v1/admin/audit?resourceType=supply_verification&limit=100
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/admin/audit?resourceType=supply_verification&limit=100
    ```
 
 #### Resolution Steps
@@ -144,10 +144,10 @@ This runbook provides operational guidance for responding to Bridge Watch alerts
 1. **Confirm Downtime**
    ```bash
    # Check bridge health endpoint
-   curl -X GET https://api.bridge-watch.io/api/v1/bridges/{bridgeId}/health
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/bridges/{bridgeId}/health
    
    # Check recent health scores
-   curl -X GET https://api.bridge-watch.io/api/v1/health?bridgeId={bridgeId}&limit=10
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/health?bridgeId={bridgeId}&limit=10
    ```
 
 2. **Assess Impact**
@@ -171,10 +171,10 @@ This runbook provides operational guidance for responding to Bridge Watch alerts
 2. **Review Monitoring Data**
    ```bash
    # Check circuit breaker status
-   curl -X GET https://api.bridge-watch.io/api/v1/circuit-breaker/status
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/circuit-breaker/status
    
    # Review recent alerts
-   curl -X GET https://api.bridge-watch.io/api/v1/alerts?bridgeId={bridgeId}&limit=20
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/alerts?bridgeId={bridgeId}&limit=20
    ```
 
 3. **Check Dependencies**
@@ -185,7 +185,7 @@ This runbook provides operational guidance for responding to Bridge Watch alerts
 
 #### Resolution Steps
 
-1. **If Bridge Watch Issue**:
+1. **If Anchor-trust-Bridge-Watch Issue**:
    - Check application logs
    - Review worker status
    - Restart failed services if needed
@@ -231,7 +231,7 @@ This runbook provides operational guidance for responding to Bridge Watch alerts
 1. **Check Current Health Score**
    ```bash
    # Get current health score
-   curl -X GET https://api.bridge-watch.io/api/v1/health/{bridgeId}
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/health/{bridgeId}
    
    # Get health score history
    curl -X GET https://api/v1/health-score-history/{bridgeId}?period=24h
@@ -259,7 +259,7 @@ This runbook provides operational guidance for responding to Bridge Watch alerts
 2. **Check Related Alerts**
    ```bash
    # Get alerts for the same bridge
-   curl -X GET https://api.bridge-watch.io/api/v1/alerts?bridgeId={bridgeId}&hours=24
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/alerts?bridgeId={bridgeId}&hours=24
    ```
 
 3. **Compare with Historical Data**
@@ -282,7 +282,7 @@ This runbook provides operational guidance for responding to Bridge Watch alerts
 
 3. **If Multiple Bridges Affected**:
    - Check for systemic issues
-   - Review Bridge Watch infrastructure
+   - Review Anchor-trust-Bridge-Watch infrastructure
    - Verify data source availability
 
 #### Escalation Criteria
@@ -312,10 +312,10 @@ This runbook provides operational guidance for responding to Bridge Watch alerts
 1. **Verify Price Data**
    ```bash
    # Check current prices from multiple sources
-   curl -X GET https://api.bridge-watch.io/api/v1/price-feeds/{assetCode}
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/price-feeds/{assetCode}
    
    # Compare with external sources
-   curl -X GET https://api.bridge-watch.io/api/v1/price-feeds/{assetCode}/comparison
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/price-feeds/{assetCode}/comparison
    ```
 
 2. **Assess Market Conditions**
@@ -338,10 +338,10 @@ This runbook provides operational guidance for responding to Bridge Watch alerts
 2. **Review Market Activity**
    ```bash
    # Check recent trades
-   curl -X GET https://api.bridge-watch.io/api/v1/pools/{assetCode}/trades?limit=50
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/pools/{assetCode}/trades?limit=50
    
    # Check liquidity depth
-   curl -X GET https://api.bridge-watch.io/api/v1/pools/{assetCode}/depth
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/pools/{assetCode}/depth
    ```
 
 3. **Analyze Deviation Pattern**
@@ -396,10 +396,10 @@ This runbook provides operational guidance for responding to Bridge Watch alerts
 1. **Verify Volume Data**
    ```bash
    # Check current volume
-   curl -X GET https://api.bridge-watch.io/api/v1/analytics/volume?assetCode={assetCode}&period=24h
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/analytics/volume?assetCode={assetCode}&period=24h
    
    # Compare with historical average
-   curl -X GET https://api.bridge-watch.io/api/v1/analytics/volume/comparison?assetCode={assetCode}
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/analytics/volume/comparison?assetCode={assetCode}
    ```
 
 2. **Identify Volume Type**
@@ -418,7 +418,7 @@ This runbook provides operational guidance for responding to Bridge Watch alerts
 1. **Analyze Transaction Patterns**
    ```bash
    # Get recent high-volume transactions
-   curl -X GET https://api.bridge-watch.io/api/v1/transactions?assetCode={assetCode}&sort=amount&limit=50
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/transactions?assetCode={assetCode}&sort=amount&limit=50
    ```
 
 2. **Check for Known Events**
@@ -480,10 +480,10 @@ This runbook provides operational guidance for responding to Bridge Watch alerts
 1. **Verify Reserve Status**
    ```bash
    # Check current reserves
-   curl -X GET https://api.bridge-watch.io/api/v1/bridges/{bridgeId}/reserves
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/bridges/{bridgeId}/reserves
    
    # Get reserve commitments
-   curl -X GET https://api.bridge-watch.io/api/v1/bridge-registry/{bridgeId}/commitments
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/bridge-registry/{bridgeId}/commitments
    ```
 
 2. **Calculate Shortfall**
@@ -503,7 +503,7 @@ This runbook provides operational guidance for responding to Bridge Watch alerts
 1. **Review Reserve History**
    ```bash
    # Get reserve history
-   curl -X GET https://api.bridge-watch.io/api/v1/bridges/{bridgeId}/reserves/history?period=7d
+   curl -X GET https://api.Anchor-trust-Bridge-Watch.io/api/v1/bridges/{bridgeId}/reserves/history?period=7d
    ```
 
 2. **Verify On-Chain Data**
@@ -594,17 +594,17 @@ This runbook provides operational guidance for responding to Bridge Watch alerts
 
 #### Security Team
 - **Trigger**: Suspected exploit, manipulation, or security breach
-- **Contact**: security@bridge-watch.io
+- **Contact**: security@Anchor-trust-Bridge-Watch.io
 - **Response Time**: Immediate
 
 #### Compliance Team
 - **Trigger**: Regulatory issues, suspicious activity
-- **Contact**: compliance@bridge-watch.io
+- **Contact**: compliance@Anchor-trust-Bridge-Watch.io
 - **Response Time**: < 1 hour
 
 #### Communications Team
 - **Trigger**: Public-facing incidents, user impact
-- **Contact**: comms@bridge-watch.io
+- **Contact**: comms@Anchor-trust-Bridge-Watch.io
 - **Response Time**: < 30 minutes
 
 ---
@@ -642,16 +642,16 @@ This runbook provides operational guidance for responding to Bridge Watch alerts
 
 ## Owner Contacts
 
-### Bridge Watch Team
+### Anchor-trust-Bridge-Watch Team
 
 | Role | Contact | Escalation Level |
 |------|---------|------------------|
-| On-Call Engineer | oncall@bridge-watch.io | Level 1 |
-| Engineering Lead | eng-lead@bridge-watch.io | Level 2 |
-| CTO | cto@bridge-watch.io | Level 3 |
-| Security Team | security@bridge-watch.io | Specialized |
-| Compliance | compliance@bridge-watch.io | Specialized |
-| Communications | comms@bridge-watch.io | Specialized |
+| On-Call Engineer | oncall@Anchor-trust-Bridge-Watch.io | Level 1 |
+| Engineering Lead | eng-lead@Anchor-trust-Bridge-Watch.io | Level 2 |
+| CTO | cto@Anchor-trust-Bridge-Watch.io | Level 3 |
+| Security Team | security@Anchor-trust-Bridge-Watch.io | Specialized |
+| Compliance | compliance@Anchor-trust-Bridge-Watch.io | Specialized |
+| Communications | comms@Anchor-trust-Bridge-Watch.io | Specialized |
 
 ### Bridge Operators
 
@@ -800,11 +800,11 @@ This runbook provides operational guidance for responding to Bridge Watch alerts
 
 | Version | Date | Changes | Author |
 |---------|------|---------|--------|
-| 1.0 | 2024-12-15 | Initial runbook creation | Bridge Watch Team |
+| 1.0 | 2024-12-15 | Initial runbook creation | Anchor-trust-Bridge-Watch Team |
 
 ### Feedback
 
-Submit runbook feedback and improvement suggestions to: runbook-feedback@bridge-watch.io
+Submit runbook feedback and improvement suggestions to: runbook-feedback@Anchor-trust-Bridge-Watch.io
 
 ---
 
@@ -838,9 +838,9 @@ Alert Triggered
 
 ### Emergency Contacts (24/7)
 
-- **On-Call**: oncall@bridge-watch.io
-- **Security**: security@bridge-watch.io (PagerDuty)
-- **Executive**: exec-oncall@bridge-watch.io
+- **On-Call**: oncall@Anchor-trust-Bridge-Watch.io
+- **Security**: security@Anchor-trust-Bridge-Watch.io (PagerDuty)
+- **Executive**: exec-oncall@Anchor-trust-Bridge-Watch.io
 
 ---
 
@@ -849,5 +849,5 @@ Alert Triggered
 - [Alert Configuration Guide](./alerts-configuration.md)
 - [Incident Response Templates](../../docs/runbooks/incident-response-templates.md)
 - [Bridge Operator Contacts](./bridge-operators.md)
-- [Monitoring Dashboard](https://dashboard.bridge-watch.io)
-- [Status Page](https://status.bridge-watch.io)
+- [Monitoring Dashboard](https://dashboard.Anchor-trust-Bridge-Watch.io)
+- [Status Page](https://status.Anchor-trust-Bridge-Watch.io)

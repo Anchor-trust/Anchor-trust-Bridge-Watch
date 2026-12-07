@@ -19,10 +19,10 @@ Use this checklist for every production deployment so readiness, verification, r
 - Confirm environment variables, secrets, API keys, and feature flags are present in the target environment.
 - Complete the [secrets audit checklist](./secrets-audit-checklist.md) when rotating or adding secrets for this release.
 - Confirm dashboards and alerts used during rollout are available:
-  - [docs/deployment/monitoring-setup.md](/Users/ab/stellardrips/Bridge-Watch/docs/deployment/monitoring-setup.md)
-  - [monitoring/runbooks/critical-alerts.md](/Users/ab/stellardrips/Bridge-Watch/monitoring/runbooks/critical-alerts.md)
+  - [docs/deployment/monitoring-setup.md](/Users/ab/Anchor-trust/Anchor-trust-Bridge-Watch/docs/deployment/monitoring-setup.md)
+  - [monitoring/runbooks/critical-alerts.md](/Users/ab/Anchor-trust/Anchor-trust-Bridge-Watch/monitoring/runbooks/critical-alerts.md)
 - Confirm backups and restore procedures are current:
-  - [docs/deployment/backup-procedures.md](/Users/ab/stellardrips/Bridge-Watch/docs/deployment/backup-procedures.md)
+  - [docs/deployment/backup-procedures.md](/Users/ab/Anchor-trust/Anchor-trust-Bridge-Watch/docs/deployment/backup-procedures.md)
 - Confirm any dependent external providers are stable and not in maintenance.
 
 ## Artifact Versioning

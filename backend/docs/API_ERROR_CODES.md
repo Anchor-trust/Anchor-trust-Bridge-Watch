@@ -1,6 +1,6 @@
 # API Error Code Reference
 
-This document provides a comprehensive list of error codes returned by the Bridge-Watch API, along with their meanings, causes, and recommended client actions.
+This document provides a comprehensive list of error codes returned by the Anchor-trust-Bridge-Watch API, along with their meanings, causes, and recommended client actions.
 
 ## Error Response Structure
 

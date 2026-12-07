@@ -1,10 +1,10 @@
 # Monitoring Setup
 
-This guide covers setting up monitoring, alerting, and observability for Stellar Bridge Watch.
+This guide covers setting up monitoring, alerting, and observability for Stellar Anchor-trust-Bridge-Watch.
 
 ## Overview
 
-Bridge Watch provides built-in monitoring capabilities:
+Anchor-trust-Bridge-Watch provides built-in monitoring capabilities:
 
 - **Health endpoints** for service health and dependency status
 - **Prometheus metrics** for time-series monitoring
@@ -29,7 +29,7 @@ Bridge Watch provides built-in monitoring capabilities:
 
 ## Health Check Endpoints
 
-Bridge Watch exposes five health endpoints on the backend (port 3001):
+Anchor-trust-Bridge-Watch exposes five health endpoints on the backend (port 3001):
 
 | Endpoint | Purpose | Response |
 |----------|---------|----------|
@@ -106,7 +106,7 @@ services:
       - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
       - prometheus_data:/prometheus
     networks:
-      - bridge-watch
+      - Anchor-trust-Bridge-Watch
 
   grafana:
     image: grafana/grafana:latest
@@ -120,7 +120,7 @@ services:
     depends_on:
       - prometheus
     networks:
-      - bridge-watch
+      - Anchor-trust-Bridge-Watch
 
 volumes:
   prometheus_data:
@@ -134,11 +134,11 @@ apiVersion: monitoring.coreos.com/v1
 kind: ServiceMonitor
 metadata:
   name: bridge-watch-monitor
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
 spec:
   selector:
     matchLabels:
-      app: bridge-watch
+      app: Anchor-trust-Bridge-Watch
       component: backend
   endpoints:
   - port: http
@@ -179,7 +179,7 @@ spec:
 
 ### Log Format
 
-Bridge Watch uses **Pino** for structured JSON logging to stdout:
+Anchor-trust-Bridge-Watch uses **Pino** for structured JSON logging to stdout:
 
 ```json
 {
@@ -230,7 +230,7 @@ output.elasticsearch:
 ```yaml
 # Promtail configuration
 scrape_configs:
-  - job_name: bridge-watch
+  - job_name: Anchor-trust-Bridge-Watch
     docker_sd_configs:
       - host: "unix:///var/run/docker.sock"
         refresh_interval: 5s
@@ -241,7 +241,7 @@ scrape_configs:
 
 ## Request Tracing
 
-Bridge Watch includes request tracing middleware that assigns a unique correlation ID to every request:
+Anchor-trust-Bridge-Watch includes request tracing middleware that assigns a unique correlation ID to every request:
 
 - **Header:** `X-Request-Id`
 - **Propagated:** Through all service calls and log entries
@@ -278,7 +278,7 @@ groups:
         labels:
           severity: critical
         annotations:
-          summary: "Bridge Watch backend is down"
+          summary: "Anchor-trust-Bridge-Watch backend is down"
 
       - alert: HighMemoryUsage
         expr: process_resident_memory_bytes{job="bridge-watch-backend"} > 450e6
@@ -286,7 +286,7 @@ groups:
         labels:
           severity: warning
         annotations:
-          summary: "Bridge Watch memory usage is high"
+          summary: "Anchor-trust-Bridge-Watch memory usage is high"
 
       - alert: HighErrorRate
         expr: rate(http_requests_total{job="bridge-watch-backend",status=~"5.."}[5m]) > 0.01

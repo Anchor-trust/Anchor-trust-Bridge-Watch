@@ -1,6 +1,6 @@
 ## Summary
 
-Implements a **Database Connection Pool Dashboard** for Bridge Watch (Issue #1182) that provides real-time and historical monitoring of connection pool metrics with operator controls and comprehensive audit trails.
+Implements a **Database Connection Pool Dashboard** for Anchor-trust-Bridge-Watch (Issue #1182) that provides real-time and historical monitoring of connection pool metrics with operator controls and comprehensive audit trails.
 
 ## What Changed
 

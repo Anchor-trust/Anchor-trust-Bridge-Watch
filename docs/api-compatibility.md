@@ -1,9 +1,9 @@
 # API Compatibility Gateway
 
-Bridge-Watch clients can pin and inspect their response contract independently of the URL version. The URL remains `/api/v1`, while contract negotiation supports either header below:
+Anchor-trust-Bridge-Watch clients can pin and inspect their response contract independently of the URL version. The URL remains `/api/v1`, while contract negotiation supports either header below:
 
 ```http
-Accept: application/vnd.bridge-watch.v1+json
+Accept: application/vnd.Anchor-trust-Bridge-Watch.v1+json
 X-API-Version: v1
 ```
 

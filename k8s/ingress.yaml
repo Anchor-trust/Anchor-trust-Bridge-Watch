@@ -2,9 +2,9 @@ apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
   name: bridge-watch-ingress
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
   labels:
-    app.kubernetes.io/name: bridge-watch
+    app.kubernetes.io/name: Anchor-trust-Bridge-Watch
   annotations:
     nginx.ingress.kubernetes.io/proxy-body-size: "10m"
     nginx.ingress.kubernetes.io/proxy-read-timeout: "60"
@@ -34,10 +34,10 @@ spec:
   ingressClassName: nginx
   tls:
     - hosts:
-        - bridge-watch.example.com
+        - Anchor-trust-Bridge-Watch.example.com
       secretName: bridge-watch-tls
   rules:
-    - host: bridge-watch.example.com
+    - host: Anchor-trust-Bridge-Watch.example.com
       http:
         paths:
           # Backend API and WebSocket

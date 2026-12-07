@@ -1,6 +1,6 @@
 # SSL/TLS Setup
 
-This guide covers configuring HTTPS and secure communication for Stellar Bridge Watch deployments.
+This guide covers configuring HTTPS and secure communication for Stellar Anchor-trust-Bridge-Watch deployments.
 
 ## Overview
 
@@ -33,7 +33,7 @@ services:
       - frontend
       - backend
     networks:
-      - bridge-watch
+      - Anchor-trust-Bridge-Watch
 
   certbot:
     image: certbot/certbot
@@ -43,7 +43,7 @@ services:
       - certbot_www:/var/www/certbot
     entrypoint: "/bin/sh -c 'trap exit TERM; while :; do certbot renew; sleep 12h & wait $${!}; done;'"
     networks:
-      - bridge-watch
+      - Anchor-trust-Bridge-Watch
 
 volumes:
   certbot_certs:

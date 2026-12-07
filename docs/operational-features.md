@@ -1,6 +1,6 @@
 # Operational Features
 
-This document describes the four operational features added to Bridge Watch for safer deployments and better operational visibility.
+This document describes the four operational features added to Anchor-trust-Bridge-Watch for safer deployments and better operational visibility.
 
 ## 1. Slow Query Regression Detection (Issue #1070)
 
@@ -439,7 +439,7 @@ Execute: POST /promotions/:id/promote
 
 ## Integration with Alert System
 
-All four features integrate with Bridge Watch's alert system:
+All four features integrate with Anchor-trust-Bridge-Watch's alert system:
 
 - Slow Query Alerts are routed through alert_rules and escalation
 - Rollback blockers trigger high-priority incidents

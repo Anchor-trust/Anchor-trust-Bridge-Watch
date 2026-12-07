@@ -36,6 +36,6 @@ export interface ApiCapabilities {
 export function compatibilityHeaders(version: ApiVersion = "v1"): Headers {
   const headers = new Headers();
   headers.set("X-API-Version", version);
-  headers.set("Accept", `application/vnd.bridge-watch.${version}+json`);
+  headers.set("Accept", `application/vnd.Anchor-trust-Bridge-Watch.${version}+json`);
   return headers;
 }

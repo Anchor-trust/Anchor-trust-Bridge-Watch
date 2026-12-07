@@ -1,6 +1,6 @@
 # CI/CD Pipeline Setup Guide
 
-This document provides a comprehensive guide to the CI/CD pipeline implementation for Stellar Bridge Watch using GitHub Actions.
+This document provides a comprehensive guide to the CI/CD pipeline implementation for Stellar Anchor-trust-Bridge-Watch using GitHub Actions.
 
 ## Table of Contents
 
@@ -750,6 +750,6 @@ Update actions to latest versions:
 
 ## Conclusion
 
-This CI/CD pipeline provides a robust, automated workflow for developing and deploying Stellar Bridge Watch. It ensures code quality, security, and reliability while enabling rapid iteration and deployment.
+This CI/CD pipeline provides a robust, automated workflow for developing and deploying Stellar Anchor-trust-Bridge-Watch. It ensures code quality, security, and reliability while enabling rapid iteration and deployment.
 
 For questions or issues, please open an issue in the repository or contact the maintainers.

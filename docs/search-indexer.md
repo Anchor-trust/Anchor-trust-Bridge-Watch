@@ -1,6 +1,6 @@
 # Search Indexer
 
-Bridge Watch now uses a denormalized `search_documents` index to support app-wide search across operational entities.
+Anchor-trust-Bridge-Watch now uses a denormalized `search_documents` index to support app-wide search across operational entities.
 
 ## Indexed Entities
 

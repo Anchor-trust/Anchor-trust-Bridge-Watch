@@ -1,6 +1,6 @@
 # Stellar Wave: Explorers and Verification Features
 
-Comprehensive implementation of four critical features for the Bridge Watch system addressing issues #1069, #1065, #1064, and #1063.
+Comprehensive implementation of four critical features for the Anchor-trust-Bridge-Watch system addressing issues #1069, #1065, #1064, and #1063.
 
 ## Overview
 
@@ -16,7 +16,7 @@ This implementation introduces four integrated monitoring and verification capab
 ### 1. Database Query Performance Explorer (#1069)
 
 #### Purpose
-Monitor, analyze, and optimize database query performance across the entire Bridge Watch system.
+Monitor, analyze, and optimize database query performance across the entire Anchor-trust-Bridge-Watch system.
 
 #### Core Capabilities
 - **Query Execution Logging**: Record all query executions with performance metrics
@@ -110,7 +110,7 @@ POST /api/v1/drift/snapshots
     "cpu": "4000m",
     "memory": "8Gi"
   },
-  "deployedBy": "automation@bridge-watch.io",
+  "deployedBy": "automation@Anchor-trust-Bridge-Watch.io",
   "deploymentTimestamp": "2026-08-24T19:00:00Z"
 }
 ```
@@ -168,12 +168,12 @@ POST   /api/v1/artifacts/:id/revoke                 - Revoke artifact
 POST /api/v1/artifacts/register
 {
   "artifactId": "bridge-watch-v1.2.3-arm64",
-  "artifactName": "Bridge Watch v1.2.3 ARM64",
+  "artifactName": "Anchor-trust-Bridge-Watch v1.2.3 ARM64",
   "artifactType": "image",
   "artifactHash": "sha256:abc123def456...",
-  "sourceRepository": "https://github.com/bridge-watch/app",
+  "sourceRepository": "https://Anchor-trust/Anchor-trust-Bridge-Watch/app",
   "sourceCommit": "abc123def456",
-  "creatorId": "ci-pipeline@bridge-watch"
+  "creatorId": "ci-pipeline@Anchor-trust-Bridge-Watch"
 }
 ```
 
@@ -185,7 +185,7 @@ POST /api/v1/artifacts/:id/verify
   "status": "warning",
   "findings": ["CVE-2024-001: Medium severity"],
   "riskLevel": "medium",
-  "verifiedBy": "security-scanner@bridge-watch"
+  "verifiedBy": "security-scanner@Anchor-trust-Bridge-Watch"
 }
 ```
 
@@ -235,7 +235,7 @@ POST /api/v1/compatibility
   "targetVersion": "1.1.0",
   "compatibilityStatus": "compatible",
   "migrationPathAvailable": true,
-  "migrationGuideUrl": "https://docs.bridge-watch.io/upgrade/1.0-to-1.1",
+  "migrationGuideUrl": "https://docs.Anchor-trust-Bridge-Watch.io/upgrade/1.0-to-1.1",
   "breakingChanges": [],
   "deprecations": [],
   "testCoverage": 92.5

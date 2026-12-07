@@ -2,8 +2,8 @@
   "dashboard": {
     "id": null,
     "uid": "bridgewatch-queue-processing",
-    "title": "Bridge Watch - BullMQ Queue Processing & DLQ",
-    "tags": ["bridge-watch", "bullmq", "workers", "queues"],
+    "title": "Anchor-trust-Bridge-Watch - BullMQ Queue Processing & DLQ",
+    "tags": ["Anchor-trust-Bridge-Watch", "bullmq", "workers", "queues"],
     "timezone": "browser",
     "schemaVersion": 39,
     "version": 1,

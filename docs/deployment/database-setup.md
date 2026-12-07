@@ -1,10 +1,10 @@
 # Database Setup
 
-This guide covers PostgreSQL with TimescaleDB setup, migrations, seeding, and maintenance for Stellar Bridge Watch.
+This guide covers PostgreSQL with TimescaleDB setup, migrations, seeding, and maintenance for Stellar Anchor-trust-Bridge-Watch.
 
 ## Overview
 
-Bridge Watch uses **PostgreSQL 15+** with the **TimescaleDB** extension for efficient time-series data storage. The database stores both relational data (assets, bridges, configurations) and high-frequency time-series data (prices, health scores, liquidity snapshots).
+Anchor-trust-Bridge-Watch uses **PostgreSQL 15+** with the **TimescaleDB** extension for efficient time-series data storage. The database stores both relational data (assets, bridges, configurations) and high-frequency time-series data (prices, health scores, liquidity snapshots).
 
 ## Database Architecture
 
@@ -119,7 +119,7 @@ make migrate-rollback-all
 docker compose exec backend npm run migrate
 
 # Kubernetes
-kubectl exec -it deploy/bridge-watch-backend -n bridge-watch -- npm run migrate
+kubectl exec -it deploy/bridge-watch-backend -n Anchor-trust-Bridge-Watch -- npm run migrate
 ```
 
 ## Seeding Data
@@ -176,7 +176,7 @@ make psql
 docker compose exec postgres psql -U bridge_watch -d bridge_watch
 
 # Kubernetes
-kubectl exec -it statefulset/bridge-watch-postgres -n bridge-watch -- \
+kubectl exec -it statefulset/bridge-watch-postgres -n Anchor-trust-Bridge-Watch -- \
   psql -U bridge_watch -d bridge_watch
 ```
 

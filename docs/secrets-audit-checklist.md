@@ -1,6 +1,6 @@
 # Secrets Audit Checklist
 
-Periodic review of secrets usage, scope, rotation readiness, and exposure for the Bridge Watch platform.
+Periodic review of secrets usage, scope, rotation readiness, and exposure for the Anchor-trust-Bridge-Watch platform.
 
 **Scope:** Runtime secrets, CI/CD credentials, Kubernetes secrets, and integration tokens.  
 **Not in scope:** Soroban contract security review — see [security-audit-checklist.md](./security-audit-checklist.md) (contract/reserve verification).

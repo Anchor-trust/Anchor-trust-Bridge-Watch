@@ -1,6 +1,6 @@
 # External Source Response Archive (#1162)
 
-Bridge Watch derives price, supply, and attestation data from third-party
+Anchor-trust-Bridge-Watch derives price, supply, and attestation data from third-party
 sources (CoinGecko, CoinMarketCap, Circle, Horizon, EVM RPC providers). When a
 derived value is later disputed — a price spike, a reserve mismatch, a
 reconciliation break — the raw upstream response is normally gone, and all that

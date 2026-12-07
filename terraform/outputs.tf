@@ -1,4 +1,4 @@
-# Bridge Watch Infrastructure Outputs
+# Anchor-trust-Bridge-Watch Infrastructure Outputs
 
 output "vpc_id" {
   description = "The ID of the VPC"

@@ -3,9 +3,9 @@ import { mockCoreApi } from "../utils/mockApi";
 
 test.beforeEach(async ({ page }) => {
   await page.addInitScript(() => {
-    window.localStorage.setItem("bridge-watch:onboarding:v1", "true");
-    window.localStorage.setItem("bridge-watch:auth:token", "mock-jwt-token");
-    window.localStorage.setItem("bridge-watch:auth:user", JSON.stringify({
+    window.localStorage.setItem("Anchor-trust-Bridge-Watch:onboarding:v1", "true");
+    window.localStorage.setItem("Anchor-trust-Bridge-Watch:auth:token", "mock-jwt-token");
+    window.localStorage.setItem("Anchor-trust-Bridge-Watch:auth:user", JSON.stringify({
       id: "user-123",
       email: "test@example.com",
       role: "admin"

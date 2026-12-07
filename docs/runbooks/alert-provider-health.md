@@ -4,7 +4,7 @@
 This runbook covers the procedure for a "Provider/Source Health Failure" alert. This happens when an external dependency (e.g., Soroban RPC, Circle API, Chainlink nodes) goes down or begins returning excessive errors.
 
 ## Prerequisites
-- Access to the Bridge Watch System Health dashboard.
+- Access to the Anchor-trust-Bridge-Watch System Health dashboard.
 - Access to external provider status pages (e.g., status.stellar.org).
 - Access to the Alert Playbook Viewer at `/alert-playbooks`.
 

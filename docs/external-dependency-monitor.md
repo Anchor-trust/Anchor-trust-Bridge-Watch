@@ -1,6 +1,6 @@
 # External Dependency Monitor
 
-Bridge Watch now tracks upstream dependency availability, latency, maintenance state, and recent heartbeat history.
+Anchor-trust-Bridge-Watch now tracks upstream dependency availability, latency, maintenance state, and recent heartbeat history.
 
 ## Covered Providers
 

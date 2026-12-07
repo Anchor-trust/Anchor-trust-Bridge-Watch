@@ -1,4 +1,4 @@
-# Bridge Watch API Changelog
+# Anchor-trust-Bridge-Watch API Changelog
 
 This document tracks all API changes, versioned updates, breaking changes, and migration notes for integrators.
 
@@ -582,4 +582,4 @@ Deprecation-Warning: endpoint=old_endpoint, replacement=new_endpoint, removal_da
 - **API Documentation**: https://docs.bridgewatch.io/api
 - **Status Page**: https://status.bridgewatch.io
 - **Support**: https://support.bridgewatch.io
-- **Issues**: https://github.com/StellaBridge/Bridge-Watch/issues
+- **Issues**: https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/issues

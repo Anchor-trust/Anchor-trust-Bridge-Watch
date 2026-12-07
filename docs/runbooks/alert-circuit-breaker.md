@@ -4,7 +4,7 @@
 This runbook covers the procedure for a "Circuit Breaker Trip" alert. This alert is triggered when an automated circuit breaker activates on a bridge or asset, halting transfers due to detected anomalies (e.g., massive outflows, extreme volatility).
 
 ## Prerequisites
-- Access to the Bridge Watch Dashboard.
+- Access to the Anchor-trust-Bridge-Watch Dashboard.
 - Access to the Soroban contract admin tools or multisig.
 - Access to the Alert Playbook Viewer at `/alert-playbooks`.
 

@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Asset Lifecycle State Timeline feature expands Bridge Watch with tracking and auditing for asset lifecycle state transitions across `INITIALIZED`, `PROVISIONED`, `ACTIVE`, `PAUSED`, `DEPRECATED`, and `RETIRED` states.
+The Asset Lifecycle State Timeline feature expands Anchor-trust-Bridge-Watch with tracking and auditing for asset lifecycle state transitions across `INITIALIZED`, `PROVISIONED`, `ACTIVE`, `PAUSED`, `DEPRECATED`, and `RETIRED` states.
 
 ## Data Model & Persistence
 

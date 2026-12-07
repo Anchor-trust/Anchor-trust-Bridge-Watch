@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =============================================================================
-# Bridge Watch — Stop Local Soroban Sandbox
+# Anchor-trust-Bridge-Watch — Stop Local Soroban Sandbox
 #
 # Stops the local Soroban sandbox container and optionally removes the
 # generated .env.sandbox file.

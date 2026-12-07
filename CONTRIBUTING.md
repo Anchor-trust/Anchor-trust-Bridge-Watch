@@ -1,8 +1,8 @@
-# Contributing to Stellar Bridge Watch
+# Contributing to Stellar Anchor-trust-Bridge-Watch
 
 First off — **thank you** for taking the time to contribute! 🎉
 
-Stellar Bridge Watch is an open-source project and we welcome contributions of every kind: code, documentation, bug reports, design, testing, and community support. No contribution is too small. Whether you're fixing a typo, writing tests, or building a major feature, you're helping make Stellar's cross-chain ecosystem safer and more transparent for everyone.
+Stellar Anchor-trust-Bridge-Watch is an open-source project and we welcome contributions of every kind: code, documentation, bug reports, design, testing, and community support. No contribution is too small. Whether you're fixing a typo, writing tests, or building a major feature, you're helping make Stellar's cross-chain ecosystem safer and more transparent for everyone.
 
 This document is your complete guide to contributing. Read it once and you'll know exactly how to go from "I want to help" to "my PR is merged."
 
@@ -29,7 +29,7 @@ This document is your complete guide to contributing. Read it once and you'll kn
 
 ## Code of Conduct
 
-This project follows our [Code of Conduct](CODE_OF_CONDUCT.md). By participating, you agree to uphold it. Please read it — it's short and ensures Bridge Watch remains a welcoming place for everyone.
+This project follows our [Code of Conduct](CODE_OF_CONDUCT.md). By participating, you agree to uphold it. Please read it — it's short and ensures Anchor-trust-Bridge-Watch remains a welcoming place for everyone.
 
 Report unacceptable behaviour to **security@stellarbridgewatch.io**. All reports are handled confidentially.
 
@@ -64,7 +64,7 @@ Look for issues labelled **`good first issue`** — these are specifically scope
 
 ### Check the issue tracker
 
-Before opening a new issue or starting work, search the [issue tracker](https://github.com/StellaBridge/Bridge-Watch/issues) to make sure the problem or idea hasn't already been raised. A quick search saves everyone time.
+Before opening a new issue or starting work, search the [issue tracker](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/issues) to make sure the problem or idea hasn't already been raised. A quick search saves everyone time.
 
 ### Get assigned before coding
 
@@ -73,7 +73,7 @@ For anything beyond a trivial fix (typos, broken links), please **comment on the
 ### Understand the project structure
 
 ```
-Bridge-Watch/
+Anchor-trust-Bridge-Watch/
 ├── backend/          Node.js / Fastify API, services, workers, migrations
 ├── frontend/         React 18 dashboard (Vite + TailwindCSS)
 ├── contracts/        Soroban smart contracts (Rust)
@@ -103,11 +103,11 @@ For a deeper introduction read [docs/DEVELOPMENT_SETUP.md](docs/DEVELOPMENT_SETU
 
 ```bash
 # 1. Fork the repo on GitHub, then clone your fork
-git clone https://github.com/YOUR_USERNAME/Bridge-Watch.git
-cd Bridge-Watch
+git clone https://github.com/YOUR_USERNAME/Anchor-trust-Bridge-Watch.git
+cd Anchor-trust-Bridge-Watch
 
 # 2. Add upstream remote
-git remote add upstream https://github.com/StellaBridge/Bridge-Watch.git
+git remote add upstream https://github.com/StellaBridge/Anchor-trust-Bridge-Watch.git
 
 # 3. Run the automated setup script
 bash scripts/setup.sh
@@ -426,7 +426,7 @@ npm run build
 # 5. Push to your fork
 git push origin feature/your-feature-name
 
-# 6. Open a PR against StellaBridge/Bridge-Watch main
+# 6. Open a PR against Anchor-trust/Anchor-trust-Bridge-Watch main
 ```
 
 ### PR checklist
@@ -591,7 +591,7 @@ Reviewers check PRs against these criteria:
 
 ## Release Process
 
-Bridge Watch uses [Semantic Versioning](https://semver.org/) (`MAJOR.MINOR.PATCH`).
+Anchor-trust-Bridge-Watch uses [Semantic Versioning](https://semver.org/) (`MAJOR.MINOR.PATCH`).
 
 | Version bump | When |
 |--------------|------|
@@ -622,8 +622,8 @@ Contributors do not need to manage releases — just make sure your PR title is 
 
 | Channel | Purpose |
 |---------|---------|
-| [GitHub Issues](https://github.com/StellaBridge/Bridge-Watch/issues) | Bug reports, feature requests, tasks |
-| [GitHub Discussions](https://github.com/StellaBridge/Bridge-Watch/discussions) | Questions, ideas, general conversation |
+| [GitHub Issues](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/issues) | Bug reports, feature requests, tasks |
+| [GitHub Discussions](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/discussions) | Questions, ideas, general conversation |
 | **security@stellarbridgewatch.io** | Security vulnerability reports (private) |
 
 ### Guidelines for communication
@@ -636,7 +636,7 @@ Contributors do not need to manage releases — just make sure your PR title is 
 ### Getting help
 
 If you're stuck setting up the project, the best place to ask is a
-[GitHub Discussion](https://github.com/StellaBridge/Bridge-Watch/discussions) — other community members may have encountered the same issue.
+[GitHub Discussion](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/discussions) — other community members may have encountered the same issue.
 
 ---
 
@@ -689,4 +689,4 @@ npm run migrate:validate
 
 ---
 
-*Thank you for contributing to Stellar Bridge Watch. Every pull request, every bug report, every documentation improvement makes the Stellar ecosystem a little bit better.* 🌟
+*Thank you for contributing to Stellar Anchor-trust-Bridge-Watch. Every pull request, every bug report, every documentation improvement makes the Stellar ecosystem a little bit better.* 🌟

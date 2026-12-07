@@ -2,9 +2,9 @@ apiVersion: policy/v1
 kind: PodDisruptionBudget
 metadata:
   name: bridge-watch-backend-pdb
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
   labels:
-    app.kubernetes.io/name: bridge-watch
+    app.kubernetes.io/name: Anchor-trust-Bridge-Watch
     app.kubernetes.io/component: backend
 spec:
   minAvailable: 1
@@ -17,9 +17,9 @@ apiVersion: policy/v1
 kind: PodDisruptionBudget
 metadata:
   name: bridge-watch-frontend-pdb
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
   labels:
-    app.kubernetes.io/name: bridge-watch
+    app.kubernetes.io/name: Anchor-trust-Bridge-Watch
     app.kubernetes.io/component: frontend
 spec:
   minAvailable: 1

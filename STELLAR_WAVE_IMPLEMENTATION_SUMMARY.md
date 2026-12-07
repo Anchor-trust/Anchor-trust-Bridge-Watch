@@ -2,7 +2,7 @@
 
 ## Overview
 
-This document summarizes the implementation of four Stellar Wave features for Bridge Watch, addressing issues #1101, #1100, #1099, and #1095. All features are designed to enhance community engagement, data transparency, and incident response capabilities.
+This document summarizes the implementation of four Stellar Wave features for Anchor-trust-Bridge-Watch, addressing issues #1101, #1100, #1099, and #1095. All features are designed to enhance community engagement, data transparency, and incident response capabilities.
 
 **Date:** August 24, 2026
 **Version:** 1.6.0
@@ -357,7 +357,7 @@ evidence_tags_cardinality
 
 **Issue Tracking:** GitHub Issues #1101, #1100, #1099, #1095
 
-**Maintainers:** Bridge Watch Team
+**Maintainers:** Anchor-trust-Bridge-Watch Team
 
 **Support Channels:**
 - GitHub Discussions

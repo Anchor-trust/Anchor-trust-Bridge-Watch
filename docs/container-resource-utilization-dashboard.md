@@ -2,7 +2,7 @@
 
 ## Overview
 
-The **Container Resource Utilization Dashboard** provides unified observability into CPU, memory, cgroup throttling, network I/O, disk throughput, and container lifecycle health across all Bridge-Watch microservices (`bridge-watch-api`, `bridge-watch-soroban-indexer`, `bridge-watch-horizon-worker`, `bridge-watch-liquidity-watcher`, `bridge-watch-outbox-processor`, `bridge-watch-timescaledb`, `bridge-watch-redis`, `bridge-watch-prometheus`).
+The **Container Resource Utilization Dashboard** provides unified observability into CPU, memory, cgroup throttling, network I/O, disk throughput, and container lifecycle health across all Anchor-trust-Bridge-Watch microservices (`bridge-watch-api`, `bridge-watch-soroban-indexer`, `bridge-watch-horizon-worker`, `bridge-watch-liquidity-watcher`, `bridge-watch-outbox-processor`, `bridge-watch-timescaledb`, `bridge-watch-redis`, `bridge-watch-prometheus`).
 
 It includes an automated capacity right-sizing recommendation engine that calculates p95 workload demands to prevent Out-Of-Memory (OOM) kills and reduce infrastructure cloud costs.
 

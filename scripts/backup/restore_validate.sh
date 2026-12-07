@@ -6,7 +6,7 @@
 # into a scratch database, and runs sanity checks. Intended for developers to
 # verify backups are actually restorable, and for periodic CI restore-drills.
 #
-# Required environment variables (matching Bridge-Watch's .env.example convention):
+# Required environment variables (matching Anchor-trust-Bridge-Watch's .env.example convention):
 #   POSTGRES_HOST, POSTGRES_PORT, POSTGRES_USER, POSTGRES_PASSWORD
 #                                        - Postgres connection (needs a role
 #                                          allowed to CREATE DATABASE)

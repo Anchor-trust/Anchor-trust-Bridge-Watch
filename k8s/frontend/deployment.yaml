@@ -2,9 +2,9 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: bridge-watch-frontend
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
   labels:
-    app.kubernetes.io/name: bridge-watch
+    app.kubernetes.io/name: Anchor-trust-Bridge-Watch
     app.kubernetes.io/component: frontend
 spec:
   replicas: 2
@@ -17,7 +17,7 @@ spec:
         app: bridge-watch-frontend
         app.kubernetes.io/component: frontend
     spec:
-      serviceAccountName: bridge-watch
+      serviceAccountName: Anchor-trust-Bridge-Watch
       # See backend/deployment.yaml — spreads replicas across zones so a
       # single zone/node-pool failure can't take down every frontend pod
       # (issue #1293).
@@ -37,9 +37,9 @@ spec:
               name: http
           env:
             - name: VITE_API_BASE_URL
-              value: "https://bridge-watch.example.com/api/v1"
+              value: "https://Anchor-trust-Bridge-Watch.example.com/api/v1"
             - name: VITE_WS_URL
-              value: "wss://bridge-watch.example.com/api/v1/ws"
+              value: "wss://Anchor-trust-Bridge-Watch.example.com/api/v1/ws"
           livenessProbe:
             httpGet:
               path: /

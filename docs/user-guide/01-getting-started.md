@@ -1,8 +1,8 @@
-# Getting Started with Stellar Bridge Watch
+# Getting Started with Stellar Anchor-trust-Bridge-Watch
 
 ## Welcome!
 
-This guide will help you get started with Stellar Bridge Watch in just a few minutes.
+This guide will help you get started with Stellar Anchor-trust-Bridge-Watch in just a few minutes.
 
 ## What You'll Learn
 
@@ -19,7 +19,7 @@ This guide will help you get started with Stellar Bridge Watch in just a few min
 
 ## Step 1: Access the Platform
 
-1. Navigate to the Stellar Bridge Watch URL
+1. Navigate to the Stellar Anchor-trust-Bridge-Watch URL
 2. The platform is publicly accessible - no login required for basic monitoring
 3. For advanced features (alerts, preferences), you'll need to connect a wallet
 
@@ -91,7 +91,7 @@ A: Yes, most data updates every 30 seconds. Some metrics update every 5 minutes.
 A: Yes, use the Export feature to download data in CSV, JSON, or Excel format.
 
 **Q: Is this free to use?**
-A: Yes, Stellar Bridge Watch is completely free and open-source.
+A: Yes, Stellar Anchor-trust-Bridge-Watch is completely free and open-source.
 
 ## Need Help?
 

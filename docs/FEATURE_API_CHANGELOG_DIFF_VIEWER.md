@@ -134,4 +134,4 @@ No breaking changes. All endpoints are additive and backward compatible.
 
 ## Support
 
-For issues, contact the Bridge Watch team or open an issue on GitHub.
+For issues, contact the Anchor-trust-Bridge-Watch team or open an issue on GitHub.

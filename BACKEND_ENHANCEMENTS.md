@@ -229,7 +229,7 @@ AWS_SECRET_ACCESS_KEY=...
 # Health Checks
 HORIZON_URL=https://horizon.stellar.org
 PRICE_FEED_URL=https://api.price-feed.com
-NOTIFICATION_SERVICE_URL=https://notifications.bridge-watch.com
+NOTIFICATION_SERVICE_URL=https://notifications.Anchor-trust-Bridge-Watch.com
 
 # E2E Tests
 E2E_BASE_URL=http://localhost:3000

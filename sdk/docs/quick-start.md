@@ -1,13 +1,13 @@
-# Bridge-Watch Contract SDK Quick-Start Guide
+# Anchor-trust-Bridge-Watch Contract SDK Quick-Start Guide
 
-The `@bridge-watch/contract-sdk` TypeScript library provides client interfaces, type-safe contract wrappers, resilience utilities, and testing harnesses for interacting with Stellar Bridge-Watch smart contracts and monitoring infrastructure.
+The `@Anchor-trust-Bridge-Watch/contract-sdk` TypeScript library provides client interfaces, type-safe contract wrappers, resilience utilities, and testing harnesses for interacting with Stellar Anchor-trust-Bridge-Watch smart contracts and monitoring infrastructure.
 
 ---
 
 ## 1. Installation
 
 ```bash
-npm install @bridge-watch/contract-sdk @stellar/stellar-sdk
+npm install @Anchor-trust-Bridge-Watch/contract-sdk @stellar/stellar-sdk
 ```
 
 ---
@@ -21,7 +21,7 @@ import {
   BridgeWatchContractSdk, 
   TypedBridgeWatchContractSdk, 
   BridgeWatchSdkConfig 
-} from "@bridge-watch/contract-sdk";
+} from "@Anchor-trust-Bridge-Watch/contract-sdk";
 
 const sdkConfig: BridgeWatchSdkConfig = {
   rpcUrl: "https://soroban-testnet.stellar.org",
@@ -46,7 +46,7 @@ console.log(`Connected to Soroban RPC. Latest Ledger: ${health.latestLedger}`);
 Query on-chain health scores, liquidity depth, price stability metrics, and pause statuses:
 
 ```typescript
-import { TypedBridgeWatchContractSdk, AssetHealth } from "@bridge-watch/contract-sdk";
+import { TypedBridgeWatchContractSdk, AssetHealth } from "@Anchor-trust-Bridge-Watch/contract-sdk";
 
 async function checkAssetStatus(sdk: TypedBridgeWatchContractSdk, assetCode: string) {
   // Query asset health score
@@ -73,7 +73,7 @@ async function checkAssetStatus(sdk: TypedBridgeWatchContractSdk, assetCode: str
 The SDK provides automatic event polling with built-in jittered exponential backoff and connection retry management:
 
 ```typescript
-import { BridgeWatchContractSdk, EventSubscription } from "@bridge-watch/contract-sdk";
+import { BridgeWatchContractSdk, EventSubscription } from "@Anchor-trust-Bridge-Watch/contract-sdk";
 
 const client = new BridgeWatchContractSdk(sdkConfig);
 
@@ -116,7 +116,7 @@ Simulate execution before submission to inspect return values, gas consumption, 
 
 ```typescript
 import * as StellarSdk from "@stellar/stellar-sdk";
-import { BridgeWatchContractSdk } from "@bridge-watch/contract-sdk";
+import { BridgeWatchContractSdk } from "@Anchor-trust-Bridge-Watch/contract-sdk";
 
 const client = new BridgeWatchContractSdk(sdkConfig);
 
@@ -151,9 +151,9 @@ import {
   createMockScValU64, 
   createMockEvent, 
   createMockWatchSubscription 
-} from "@bridge-watch/contract-sdk";
+} from "@Anchor-trust-Bridge-Watch/contract-sdk";
 
-describe("Bridge-Watch Integration Test Suite", () => {
+describe("Anchor-trust-Bridge-Watch Integration Test Suite", () => {
   it("creates valid ScVal mock values for testing", () => {
     const stringVal = createMockScValString("XLM");
     const u64Val = createMockScValU64(500000);

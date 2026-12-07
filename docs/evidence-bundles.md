@@ -9,7 +9,7 @@ commitment is also appended to an **append-only transparency log** (an RFC 6962
 Merkle tree) that publishes inclusion and consistency proofs, so an auditor can
 show a bundle existed at a point in time and that the log was never rewritten.
 
-Nothing in verification requires trusting the Bridge Watch database: the bundle
+Nothing in verification requires trusting the Anchor-trust-Bridge-Watch database: the bundle
 document carries the signer's public key, the log's signed tree head, and all
 Merkle proof material.
 

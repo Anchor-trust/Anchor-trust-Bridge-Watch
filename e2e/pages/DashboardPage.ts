@@ -16,7 +16,7 @@ export class DashboardPage {
   }
 
   async dismissOnboardingIfPresent(): Promise<void> {
-    const dialog = this.page.getByRole("dialog", { name: "Welcome to Bridge Watch" });
+    const dialog = this.page.getByRole("dialog", { name: "Welcome to Anchor-trust-Bridge-Watch" });
     if (await dialog.isVisible()) {
       const skipButton = this.page.getByRole("button", { name: "Skip" });
       if (await skipButton.isVisible()) {

@@ -1,6 +1,6 @@
 # Clipboard Copy API
 
-Bridge Watch provides reusable copy-to-clipboard primitives for hashes, addresses, values, and shareable links.
+Anchor-trust-Bridge-Watch provides reusable copy-to-clipboard primitives for hashes, addresses, values, and shareable links.
 
 ## One-click button
 

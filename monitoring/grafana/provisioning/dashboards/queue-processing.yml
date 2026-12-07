@@ -3,7 +3,7 @@ apiVersion: 1
 providers:
   - name: bridge-watch-queue-processing
     orgId: 1
-    folder: Bridge Watch - Workers
+    folder: Anchor-trust-Bridge-Watch - Workers
     type: file
     disableDeletion: false
     editable: true

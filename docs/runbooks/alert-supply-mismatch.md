@@ -4,7 +4,7 @@
 This runbook details the steps to investigate and resolve a "Supply Mismatch" alert. This occurs when the total supply of a bridged token on the Stellar network does not equal the locked collateral on the source chain (e.g., Ethereum).
 
 ## Prerequisites
-- Access to Bridge Watch Reconciliation dashboard.
+- Access to Anchor-trust-Bridge-Watch Reconciliation dashboard.
 - Access to source chain block explorers (e.g., Etherscan).
 - Access to the Alert Playbook Viewer at `/alert-playbooks`.
 

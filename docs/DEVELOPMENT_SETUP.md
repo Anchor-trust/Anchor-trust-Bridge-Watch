@@ -1,6 +1,6 @@
 # Development Environment Setup
 
-This guide covers setting up the Bridge Watch development environment from scratch. You can use the **automated setup script** or follow the manual steps below.
+This guide covers setting up the Anchor-trust-Bridge-Watch development environment from scratch. You can use the **automated setup script** or follow the manual steps below.
 
 ## Table of Contents
 
@@ -22,8 +22,8 @@ The fastest way to get started:
 
 ```bash
 # Clone the repository
-git clone https://github.com/StellaBridge/Bridge-Watch.git
-cd Bridge-Watch
+git clone https://github.com/StellaBridge/Anchor-trust-Bridge-Watch.git
+cd Anchor-trust-Bridge-Watch
 
 # Run the setup script
 ./scripts/setup.sh
@@ -100,8 +100,8 @@ If you prefer to set up manually instead of using the script:
 ### 1. Clone and Enter Repository
 
 ```bash
-git clone https://github.com/StellaBridge/Bridge-Watch.git
-cd Bridge-Watch
+git clone https://github.com/StellaBridge/Anchor-trust-Bridge-Watch.git
+cd Anchor-trust-Bridge-Watch
 ```
 
 ### 2. Environment Variables
@@ -214,7 +214,7 @@ Usage: ./scripts/setup.sh [OPTIONS]
 ## Architecture Overview
 
 ```
-Bridge-Watch/
+Anchor-trust-Bridge-Watch/
 ├── backend/            # Fastify API + background workers (TypeScript)
 │   ├── src/
 │   │   ├── api/        # Route handlers
@@ -232,7 +232,7 @@ Bridge-Watch/
 │       ├── pages/      # Route pages
 │       └── services/   # API client
 ├── contracts/          # Soroban smart contracts (Rust)
-│   ├── soroban/        # Main Bridge Watch contract
+│   ├── soroban/        # Main Anchor-trust-Bridge-Watch contract
 │   └── transfer_state_machine/
 ├── scripts/            # Setup and utility scripts
 ├── docs/               # Project documentation
@@ -478,7 +478,7 @@ cargo build 2>&1 | head -20
 - Use WSL2 with Ubuntu for the best experience
 - Install Docker Desktop with the WSL2 backend
 - Run all commands from inside the WSL2 terminal
-- The repo should be cloned inside the WSL2 filesystem (e.g., `~/projects/Bridge-Watch`) for best performance — avoid `/mnt/c/`
+- The repo should be cloned inside the WSL2 filesystem (e.g., `~/Anchor-trust/Anchor-trust-Bridge-Watch`) for best performance — avoid `/mnt/c/`
 
 ### CI Environments
 

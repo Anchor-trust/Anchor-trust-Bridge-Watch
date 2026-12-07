@@ -4,7 +4,7 @@
 This runbook covers the procedure for responding to a "Depeg" alert. A depeg occurs when a stable asset's price on Stellar deviates significantly from its target peg (e.g., $1.00) beyond the configured threshold for a sustained period.
 
 ## Prerequisites
-- Access to the Bridge Watch dashboard and Grafana dashboards.
+- Access to the Anchor-trust-Bridge-Watch dashboard and Grafana dashboards.
 - Access to the Alert Playbook Viewer at `/alert-playbooks`.
 - Permissions to view price oracle feeds and DEX liquidity metrics.
 
@@ -12,7 +12,7 @@ This runbook covers the procedure for responding to a "Depeg" alert. A depeg occ
 
 ### 1. Detection
 - Review the alert notification details (asset, current price, threshold).
-- Confirm the depeg on the Bridge Watch Asset Overview dashboard.
+- Confirm the depeg on the Anchor-trust-Bridge-Watch Asset Overview dashboard.
 - Check external oracles (e.g., Chainlink, Band) and CEX prices to verify if it's a global depeg or an isolated Stellar DEX liquidity issue.
 
 ### 2. Triage

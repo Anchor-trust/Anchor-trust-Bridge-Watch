@@ -1,8 +1,8 @@
-# Bridge Watch Governance — Best Practices & Economic Model
+# Anchor-trust-Bridge-Watch Governance — Best Practices & Economic Model
 
 ## Overview
 
-The `GovernanceContract` implements a decentralised, on-chain governance system for the Bridge Watch protocol. Token holders propose and vote on parameter changes, operator approvals, and emergency actions. Execution is enforced through a configurable timelock to protect the protocol against governance attacks.
+The `GovernanceContract` implements a decentralised, on-chain governance system for the Anchor-trust-Bridge-Watch protocol. Token holders propose and vote on parameter changes, operator approvals, and emergency actions. Execution is enforced through a configurable timelock to protect the protocol against governance attacks.
 
 ---
 

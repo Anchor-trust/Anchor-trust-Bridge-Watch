@@ -19,7 +19,7 @@ variable "alert_email" {
 
 # CloudWatch Log Group for Application
 resource "aws_cloudwatch_log_group" "app" {
-  name              = "/bridge-watch/${var.environment}/backend"
+  name              = "/Anchor-trust-Bridge-Watch/${var.environment}/backend"
   retention_in_days = 30
 
   tags = {

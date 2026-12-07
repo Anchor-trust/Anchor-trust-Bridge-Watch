@@ -1,6 +1,6 @@
 # Custom Metric Query Language
 
-Saved metrics use **read-only SQL SELECT** statements against Bridge Watch analytics tables.
+Saved metrics use **read-only SQL SELECT** statements against Anchor-trust-Bridge-Watch analytics tables.
 
 ## Rules
 

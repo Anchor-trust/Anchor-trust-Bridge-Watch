@@ -2,7 +2,7 @@
 
 ## Overview
 
-This PR implements four coordinated improvements to the Bridge Watch application:
+This PR implements four coordinated improvements to the Anchor-trust-Bridge-Watch application:
 
 - **#860**: DateRangePicker component enhancement and Analytics page integration
 - **#854**: Environment-driven CORS configuration replacing hardcoded origins  

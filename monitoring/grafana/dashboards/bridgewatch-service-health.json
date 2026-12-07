@@ -2,8 +2,8 @@
   "dashboard": {
     "id": null,
     "uid": "bridgewatch-service-health",
-    "title": "Bridge Watch - Service Health (Template)",
-    "tags": ["bridge-watch", "template", "service-health"],
+    "title": "Anchor-trust-Bridge-Watch - Service Health (Template)",
+    "tags": ["Anchor-trust-Bridge-Watch", "template", "service-health"],
     "timezone": "browser",
     "schemaVersion": 39,
     "version": 1,

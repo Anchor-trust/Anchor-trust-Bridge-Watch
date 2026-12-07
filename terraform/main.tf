@@ -42,7 +42,7 @@ provider "aws" {
 
   default_tags {
     tags = {
-      Project     = "Bridge-Watch"
+      Project     = "Anchor-trust-Bridge-Watch"
       Environment = var.environment
       ManagedBy   = "Terraform"
     }

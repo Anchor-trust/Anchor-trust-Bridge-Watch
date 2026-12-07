@@ -1,6 +1,6 @@
 # Cost Optimization Guide
 
-Practical strategies for reducing operational costs in Bridge Watch deployments.
+Practical strategies for reducing operational costs in Anchor-trust-Bridge-Watch deployments.
 
 ---
 
@@ -24,7 +24,7 @@ Estimated monthly cost for the low-traffic tier on AWS: **~$120–160 USD**.
 
 ### Response compression
 
-Enable gzip/brotli at the Nginx or load-balancer layer. Bridge Watch API responses are JSON-heavy and typically compress 4–6×.
+Enable gzip/brotli at the Nginx or load-balancer layer. Anchor-trust-Bridge-Watch API responses are JSON-heavy and typically compress 4–6×.
 
 ```nginx
 # nginx.conf
@@ -170,7 +170,7 @@ DELETE FROM transfers WHERE created_at < NOW() - INTERVAL '90 days';
 
 ### Horizontal vs vertical scaling
 
-Bridge Watch API workers are stateless — prefer horizontal scaling (more small nodes) over vertical. This gives better availability and lets you scale to zero non-critical workers overnight.
+Anchor-trust-Bridge-Watch API workers are stateless — prefer horizontal scaling (more small nodes) over vertical. This gives better availability and lets you scale to zero non-critical workers overnight.
 
 ### Spot / preemptible instances
 
@@ -189,7 +189,7 @@ tolerations:
 
 ### Auto-scaling policies
 
-Scale API replicas based on CPU utilization rather than request count — CPU is a better proxy for Bridge Watch workloads which include crypto verification.
+Scale API replicas based on CPU utilization rather than request count — CPU is a better proxy for Anchor-trust-Bridge-Watch workloads which include crypto verification.
 
 ```yaml
 # k8s/api/hpa.yaml
@@ -258,4 +258,4 @@ Recommended metrics to track:
 | Table partitioning | High | 40–70% query time at scale | Migration effort |
 | Trace sampling | Low | 80–90% trace storage | Reduced observability for normal requests |
 
-Start with compression, TTL tuning, and spot instances — together they reduce the typical Bridge Watch monthly bill by 35–45% with minimal risk.
+Start with compression, TTL tuning, and spot instances — together they reduce the typical Anchor-trust-Bridge-Watch monthly bill by 35–45% with minimal risk.

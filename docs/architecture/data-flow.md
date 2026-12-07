@@ -1,6 +1,6 @@
 # Data Flow
 
-Data flow diagrams describing how data moves through Stellar Bridge Watch, from external sources to the user interface.
+Data flow diagrams describing how data moves through Stellar Anchor-trust-Bridge-Watch, from external sources to the user interface.
 
 ## Primary Data Flows
 

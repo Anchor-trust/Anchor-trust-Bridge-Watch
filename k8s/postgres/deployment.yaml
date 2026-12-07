@@ -2,9 +2,9 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: postgres
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
   labels:
-    app.kubernetes.io/name: bridge-watch
+    app.kubernetes.io/name: Anchor-trust-Bridge-Watch
     app.kubernetes.io/component: postgres
 spec:
   replicas: 1
@@ -17,7 +17,7 @@ spec:
         app: postgres
         app.kubernetes.io/component: postgres
     spec:
-      serviceAccountName: bridge-watch
+      serviceAccountName: Anchor-trust-Bridge-Watch
       containers:
         - name: postgres
           image: timescale/timescaledb:latest-pg15
@@ -84,9 +84,9 @@ apiVersion: v1
 kind: Service
 metadata:
   name: postgres-service
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
   labels:
-    app.kubernetes.io/name: bridge-watch
+    app.kubernetes.io/name: Anchor-trust-Bridge-Watch
     app.kubernetes.io/component: postgres
 spec:
   selector:

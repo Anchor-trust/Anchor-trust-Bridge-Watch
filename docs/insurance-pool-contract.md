@@ -2,7 +2,7 @@
 
 ## Scope
 
-This document describes the Soroban insurance pool contract implemented for issue #10 in Bridge-Watch.
+This document describes the Soroban insurance pool contract implemented for issue #10 in Anchor-trust-Bridge-Watch.
 
 Implemented in:
 - contracts/soroban/src/insurance_pool.rs

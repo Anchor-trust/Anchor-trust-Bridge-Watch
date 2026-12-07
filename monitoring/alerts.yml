@@ -10,9 +10,9 @@ groups:
           service: backend
           team: platform
         annotations:
-          summary: "Bridge Watch backend is down"
+          summary: "Anchor-trust-Bridge-Watch backend is down"
           description: "Prometheus cannot scrape backend metrics for more than 2 minutes."
-          runbook_url: "https://github.com/StellaBridge/Bridge-Watch/blob/main/monitoring/runbooks/critical-alerts.md#backenddown"
+          runbook_url: "https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/blob/main/monitoring/runbooks/critical-alerts.md#backenddown"
 
       - alert: UptimeProbeFailed
         expr: probe_success == 0
@@ -24,7 +24,7 @@ groups:
         annotations:
           summary: "Uptime probe failed"
           description: "Probe failed for {{ $labels.instance }}."
-          runbook_url: "https://github.com/StellaBridge/Bridge-Watch/blob/main/monitoring/runbooks/critical-alerts.md#uptimeprobefailed"
+          runbook_url: "https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/blob/main/monitoring/runbooks/critical-alerts.md#uptimeprobefailed"
 
   - name: bridge-watch-resources
     interval: 30s
@@ -39,7 +39,7 @@ groups:
         annotations:
           summary: "High CPU usage"
           description: "CPU usage is above 85% on {{ $labels.instance }}."
-          runbook_url: "https://github.com/StellaBridge/Bridge-Watch/blob/main/monitoring/runbooks/critical-alerts.md#highcpuusage"
+          runbook_url: "https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/blob/main/monitoring/runbooks/critical-alerts.md#highcpuusage"
 
       - alert: HighMemoryUsage
         expr: (1 - (node_memory_MemAvailable_bytes / node_memory_MemTotal_bytes)) * 100 > 90
@@ -51,7 +51,7 @@ groups:
         annotations:
           summary: "High memory usage"
           description: "Memory usage is above 90% on {{ $labels.instance }}."
-          runbook_url: "https://github.com/StellaBridge/Bridge-Watch/blob/main/monitoring/runbooks/critical-alerts.md#highmemoryusage"
+          runbook_url: "https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/blob/main/monitoring/runbooks/critical-alerts.md#highmemoryusage"
 
   - name: bridge-watch-application
     interval: 30s
@@ -66,7 +66,7 @@ groups:
         annotations:
           summary: "High HTTP 5xx error rate"
           description: "HTTP 5xx rate is above 5% over 5 minutes."
-          runbook_url: "https://github.com/StellaBridge/Bridge-Watch/blob/main/monitoring/runbooks/critical-alerts.md#highhttperrorrate"
+          runbook_url: "https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/blob/main/monitoring/runbooks/critical-alerts.md#highhttperrorrate"
 
       - alert: HighP95Latency
         expr: histogram_quantile(0.95, sum by (le) (rate(http_request_duration_seconds_bucket[5m]))) > 2
@@ -78,7 +78,7 @@ groups:
         annotations:
           summary: "High p95 latency"
           description: "HTTP p95 latency is above 2s for 10 minutes."
-          runbook_url: "https://github.com/StellaBridge/Bridge-Watch/blob/main/monitoring/runbooks/critical-alerts.md#highp95latency"
+          runbook_url: "https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/blob/main/monitoring/runbooks/critical-alerts.md#highp95latency"
 
       - alert: BridgeHealthLow
         expr: bridge_health_score < 80
@@ -90,7 +90,7 @@ groups:
         annotations:
           summary: "Bridge health score low"
           description: "{{ $labels.bridge_name }} health score dropped below 80."
-          runbook_url: "https://github.com/StellaBridge/Bridge-Watch/blob/main/monitoring/runbooks/critical-alerts.md#bridgehealthlow"
+          runbook_url: "https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/blob/main/monitoring/runbooks/critical-alerts.md#bridgehealthlow"
 
       - alert: BullQueueFailedGrowingRapidly
         expr: rate(bull_queue_failed_total[5m]) > 0.1
@@ -102,4 +102,4 @@ groups:
         annotations:
           summary: "BullMQ failed jobs growing rapidly"
           description: "The rate of failed jobs in queue {{ $labels.queue_name }} is increasing rapidly."
-          runbook_url: "https://github.com/StellaBridge/Bridge-Watch/blob/main/monitoring/runbooks/critical-alerts.md#bullqueuefailedgrowingrapidly"
+          runbook_url: "https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/blob/main/monitoring/runbooks/critical-alerts.md#bullqueuefailedgrowingrapidly"

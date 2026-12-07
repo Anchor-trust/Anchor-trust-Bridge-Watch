@@ -1,8 +1,8 @@
-# Outbox Pattern Implementation - Bridge Watch
+# Outbox Pattern Implementation - Anchor-trust-Bridge-Watch
 
 ## Overview
 
-This document describes the complete implementation of the Transactional Outbox Pattern in Bridge Watch, providing guaranteed event delivery with at-least-once semantics, ordering guarantees, retry logic, and dead-letter queue handling.
+This document describes the complete implementation of the Transactional Outbox Pattern in Anchor-trust-Bridge-Watch, providing guaranteed event delivery with at-least-once semantics, ordering guarantees, retry logic, and dead-letter queue handling.
 
 ## Architecture
 

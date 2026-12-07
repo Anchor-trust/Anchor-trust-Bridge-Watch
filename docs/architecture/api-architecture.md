@@ -1,6 +1,6 @@
 # API Architecture
 
-Design and structure of the Stellar Bridge Watch backend API.
+Design and structure of the Stellar Anchor-trust-Bridge-Watch backend API.
 
 ## Overview
 

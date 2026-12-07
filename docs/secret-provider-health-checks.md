@@ -2,7 +2,7 @@
 
 ## Overview
 
-Bridge-Watch interacts with multiple external secret management systems (HashiCorp Vault, AWS Secrets Manager, Google Cloud Secret Manager, Azure Key Vault, Kubernetes Secrets, and Environment configurations) to manage critical bridge signing keys, RPC credentials, and webhook secrets.
+Anchor-trust-Bridge-Watch interacts with multiple external secret management systems (HashiCorp Vault, AWS Secrets Manager, Google Cloud Secret Manager, Azure Key Vault, Kubernetes Secrets, and Environment configurations) to manage critical bridge signing keys, RPC credentials, and webhook secrets.
 
 The **Secret Provider Health Checks** subsystem continuously validates reachability, token/IAM lease validity, read permissions, TLS certificates, and latency across providers. If a primary provider degrades or fails, the subsystem triggers automated zero-downtime failover to secondary hot-standby providers.
 

@@ -1,6 +1,6 @@
 # Deployment Guide
 
-This document covers deployment of Stellar Bridge Watch to production environments, including Railway.app configuration and cold-start optimization.
+This document covers deployment of Stellar Anchor-trust-Bridge-Watch to production environments, including Railway.app configuration and cold-start optimization.
 
 ## Table of Contents
 
@@ -16,7 +16,7 @@ This document covers deployment of Stellar Bridge Watch to production environmen
 
 ## Railway.app Deployment
 
-Stellar Bridge Watch uses [Railway.app](https://railway.app) for production deployment. Configuration is managed through `railway.toml` in the project root.
+Stellar Anchor-trust-Bridge-Watch uses [Railway.app](https://railway.app) for production deployment. Configuration is managed through `railway.toml` in the project root.
 
 ### Quick start
 

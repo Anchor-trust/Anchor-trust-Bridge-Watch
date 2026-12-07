@@ -2,7 +2,7 @@ apiVersion: networking.k8s.io/v1
 kind: NetworkPolicy
 metadata:
   name: bridge-watch-backend-policy
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
 spec:
   podSelector:
     matchLabels:
@@ -65,7 +65,7 @@ apiVersion: networking.k8s.io/v1
 kind: NetworkPolicy
 metadata:
   name: bridge-watch-frontend-policy
-  namespace: bridge-watch
+  namespace: Anchor-trust-Bridge-Watch
 spec:
   podSelector:
     matchLabels:

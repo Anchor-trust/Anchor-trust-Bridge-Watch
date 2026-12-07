@@ -1,6 +1,6 @@
 # Prerequisites
 
-This document lists all required tools, accounts, and system requirements for deploying Stellar Bridge Watch.
+This document lists all required tools, accounts, and system requirements for deploying Stellar Anchor-trust-Bridge-Watch.
 
 ## System Requirements
 

@@ -1,6 +1,6 @@
 # Monitoring Dashboard Templates
 
-This repo includes **reusable Grafana dashboard templates** that can be imported into any Grafana instance connected to a Prometheus scraping Bridge Watch metrics.
+This repo includes **reusable Grafana dashboard templates** that can be imported into any Grafana instance connected to a Prometheus scraping Anchor-trust-Bridge-Watch metrics.
 
 Templates live in:
 
@@ -36,7 +36,7 @@ Example screenshots (SVG previews) live in:
 
 ### Core service metrics (backend)
 
-Bridge Watch backend exports Prometheus metrics on `GET /metrics`.
+Anchor-trust-Bridge-Watch backend exports Prometheus metrics on `GET /metrics`.
 
 - `http_requests_total{method,route,status_code}`
   - Used for request rate, error rate.

@@ -2,9 +2,9 @@
   "dashboard": {
     "id": null,
     "uid": "bridgewatch-api-latency-heatmap",
-    "title": "Bridge Watch - API Endpoint Latency Heatmap",
+    "title": "Anchor-trust-Bridge-Watch - API Endpoint Latency Heatmap",
     "description": "Per-endpoint HTTP request latency heatmaps and percentile summaries derived from the http_request_duration_seconds Prometheus histogram.",
-    "tags": ["bridge-watch", "api", "latency", "heatmap"],
+    "tags": ["Anchor-trust-Bridge-Watch", "api", "latency", "heatmap"],
     "timezone": "browser",
     "schemaVersion": 39,
     "version": 1,

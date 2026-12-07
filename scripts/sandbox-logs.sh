@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =============================================================================
-# Bridge Watch — View Sandbox Logs
+# Anchor-trust-Bridge-Watch — View Sandbox Logs
 #
 # Follows live logs from the Soroban sandbox container.
 #

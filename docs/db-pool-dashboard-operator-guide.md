@@ -4,7 +4,7 @@
 
 ### Access the Dashboard
 
-1. Log in to Bridge Watch
+1. Log in to Anchor-trust-Bridge-Watch
 2. Navigate to **Dashboards** → **Database Pool**
 3. You'll see the pool health at a glance
 

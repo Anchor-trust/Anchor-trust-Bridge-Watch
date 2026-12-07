@@ -8,7 +8,7 @@ body:
       value: |
         Thanks for taking the time to propose a feature! Well-described feature requests are much easier to discuss and prioritise.
 
-        **Before submitting:** please search [existing issues](https://github.com/StellaBridge/Bridge-Watch/issues) and [discussions](https://github.com/StellaBridge/Bridge-Watch/discussions) to see if this has already been raised.
+        **Before submitting:** please search [existing issues](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/issues) and [discussions](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/discussions) to see if this has already been raised.
 
   - type: checkboxes
     id: prerequisites

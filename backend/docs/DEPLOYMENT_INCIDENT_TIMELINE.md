@@ -1,6 +1,6 @@
 # Deployment Incident Timeline
 
-> Issue #1192 — Implement Deployment Incident Timeline for Bridge-Watch.
+> Issue #1192 — Implement Deployment Incident Timeline for Anchor-trust-Bridge-Watch.
 
 ## Overview
 

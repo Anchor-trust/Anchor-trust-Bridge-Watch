@@ -1,6 +1,6 @@
 # Troubleshooting Guide
 
-Common issues, debugging steps, and operational runbooks for Stellar Bridge Watch.
+Common issues, debugging steps, and operational runbooks for Stellar Anchor-trust-Bridge-Watch.
 
 ## Quick Diagnostics
 
@@ -89,7 +89,7 @@ docker compose exec redis redis-cli -a "$REDIS_PASSWORD" ping
 
 1. **Container not started:** `docker compose up -d redis`
 2. **Password mismatch:** Verify `REDIS_PASSWORD` in `.env` matches the Redis configuration
-3. **Connection from wrong network:** Ensure the backend is on the `bridge-watch` network
+3. **Connection from wrong network:** Ensure the backend is on the `Anchor-trust-Bridge-Watch` network
 
 ### Frontend Shows Blank Page
 
@@ -231,7 +231,7 @@ curl http://localhost:3001/health/detailed
 docker compose up -d --scale backend=3
 
 # Kubernetes
-kubectl scale deployment bridge-watch-backend --replicas=5 -n bridge-watch
+kubectl scale deployment bridge-watch-backend --replicas=5 -n Anchor-trust-Bridge-Watch
 ```
 
 ### Runbook: Emergency Database Recovery
@@ -330,8 +330,8 @@ docker compose exec postgres psql -U bridge_watch -c \
 
 If you cannot resolve an issue using this guide:
 
-1. Search [existing issues](https://github.com/StellaBridge/Bridge-Watch/issues) for similar problems
-2. Check the [discussions](https://github.com/StellaBridge/Bridge-Watch/discussions) for community solutions
+1. Search [existing issues](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/issues) for similar problems
+2. Check the [discussions](https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/discussions) for community solutions
 3. Open a new issue with:
    - Error messages and logs
    - Steps to reproduce

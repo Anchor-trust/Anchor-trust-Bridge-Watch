@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =============================================================================
-# Bridge Watch — Reset Local Soroban Sandbox
+# Anchor-trust-Bridge-Watch — Reset Local Soroban Sandbox
 #
 # Stops the sandbox, removes volumes for a clean slate, then restarts.
 #

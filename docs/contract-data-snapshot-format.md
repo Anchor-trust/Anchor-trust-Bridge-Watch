@@ -1,6 +1,6 @@
 # Contract Data Snapshot Format
 
-Bridge Watch exposes a compact, read-only snapshot of current on-chain contract state for off-chain synchronization, backups, and auditing.
+Anchor-trust-Bridge-Watch exposes a compact, read-only snapshot of current on-chain contract state for off-chain synchronization, backups, and auditing.
 
 ## Entrypoints
 

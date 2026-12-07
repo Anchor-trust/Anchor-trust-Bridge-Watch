@@ -6,7 +6,7 @@ Accepted
 
 ## Context
 
-Bridge Watch requires reliable background job processing for recurring tasks: fetching bridge prices every 30 seconds, computing health scores every minute, checking bridge availability, cleaning up stale data, and sending alert notifications. These jobs must be resilient to failures, support retry logic, and avoid duplicate execution.
+Anchor-trust-Bridge-Watch requires reliable background job processing for recurring tasks: fetching bridge prices every 30 seconds, computing health scores every minute, checking bridge availability, cleaning up stale data, and sending alert notifications. These jobs must be resilient to failures, support retry logic, and avoid duplicate execution.
 
 Options considered:
 1. **Simple `setInterval`** — Native Node.js timers

@@ -1,15 +1,15 @@
 # Docker Deployment Guide
 
-This guide covers deploying Stellar Bridge Watch using Docker and Docker Compose for development and production environments.
+This guide covers deploying Stellar Anchor-trust-Bridge-Watch using Docker and Docker Compose for development and production environments.
 
 ## Architecture
 
-Bridge Watch uses a multi-container architecture with Docker Compose:
+Anchor-trust-Bridge-Watch uses a multi-container architecture with Docker Compose:
 
 ```
 ┌──────────────────────────────────────────────────────────┐
 │                    Docker Network                        │
-│                   (bridge-watch)                         │
+│                   (Anchor-trust-Bridge-Watch)                         │
 │                                                          │
 │  ┌───────────┐  ┌───────────┐  ┌───────────────────┐   │
 │  │ Frontend   │  │ Backend   │  │ Background Workers│   │
@@ -329,7 +329,7 @@ services:
 
 ## Docker Network
 
-All services communicate over a single bridge network (`bridge-watch`). Service names are used as hostnames:
+All services communicate over a single bridge network (`Anchor-trust-Bridge-Watch`). Service names are used as hostnames:
 
 - `postgres` — Database
 - `redis` — Cache

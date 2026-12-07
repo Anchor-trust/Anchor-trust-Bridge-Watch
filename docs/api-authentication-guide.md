@@ -1,10 +1,10 @@
 # API Authentication Guide
 
-This guide explains how API authentication works in Bridge Watch, including API key methods, scope design, token lifecycle, and common failure modes.
+This guide explains how API authentication works in Anchor-trust-Bridge-Watch, including API key methods, scope design, token lifecycle, and common failure modes.
 
 ## Authentication Methods
 
-Bridge Watch currently supports API-key authentication for protected REST endpoints.
+Anchor-trust-Bridge-Watch currently supports API-key authentication for protected REST endpoints.
 
 ### API key header
 
@@ -25,7 +25,7 @@ Use this only for initial environment setup and emergency recovery. Replace with
 
 ## Scope Model
 
-Bridge Watch enforces allow-list scopes at route level. A key must include every scope required by the target route.
+Anchor-trust-Bridge-Watch enforces allow-list scopes at route level. A key must include every scope required by the target route.
 
 ### Scope matching rules
 

@@ -1,6 +1,6 @@
 # Reconciliation workflow
 
-Bridge Watch reconciles three values for each bridged asset:
+Anchor-trust-Bridge-Watch reconciles three values for each bridged asset:
 
 - On-chain supply observed on Stellar
 - Reserve attestation or reserve commitment supplied by the bridge operator
